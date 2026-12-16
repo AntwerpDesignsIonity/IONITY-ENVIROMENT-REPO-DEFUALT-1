@@ -1,0 +1,20 @@
+{
+  "sourceId": "whitecase-ai-watch",
+  "requestedUrl": "https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker",
+  "finalUrl": "https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker",
+  "httpStatus": 403,
+  "fetchedAt": "2026-12-16T16:18:02Z",
+  "contentType": "text/html",
+  "sha256": "e0855ea687d339f4b6b27061839af416c04ffd59a2b923becd0f6dfcf898ca83",
+  "bytesStored": 452,
+  "truncated": false,
+  "robots": "robots-http-403",
+  "flags": [
+    "blocked"
+  ],
+  "error": "HTTP 403",
+  "pageTitle": null,
+  "bodyFile": "whitecase-ai-watch.body.html",
+  "extractFile": "whitecase-ai-watch.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

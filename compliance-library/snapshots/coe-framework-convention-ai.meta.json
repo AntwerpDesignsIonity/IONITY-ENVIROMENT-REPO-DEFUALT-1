@@ -1,0 +1,20 @@
+{
+  "sourceId": "coe-framework-convention-ai",
+  "requestedUrl": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+  "finalUrl": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+  "httpStatus": 403,
+  "fetchedAt": "2026-12-16T16:19:11Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "a8edbe2045ee2a32767a87a4a55011ec050ce39bd5604facfb7c526f4e21267e",
+  "bytesStored": 5719,
+  "truncated": false,
+  "robots": "robots-http-403",
+  "flags": [
+    "blocked"
+  ],
+  "error": "HTTP 403",
+  "pageTitle": null,
+  "bodyFile": "coe-framework-convention-ai.body.html",
+  "extractFile": "coe-framework-convention-ai.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

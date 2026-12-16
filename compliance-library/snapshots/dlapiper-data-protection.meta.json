@@ -1,0 +1,20 @@
+{
+  "sourceId": "dlapiper-data-protection",
+  "requestedUrl": "https://www.dlapiperdataprotection.com/",
+  "finalUrl": "https://www.dlapiperdataprotection.com/",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:20Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "e57dcd1cacc7c124054764b5cfede405c9fd952c3c2386bd04ef83eeee91b72a",
+  "bytesStored": 219292,
+  "truncated": false,
+  "robots": "no-robots-txt",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Data Protection Laws of the World",
+  "bodyFile": "dlapiper-data-protection.body.html",
+  "extractFile": "dlapiper-data-protection.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

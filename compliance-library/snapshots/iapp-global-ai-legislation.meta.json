@@ -1,0 +1,20 @@
+{
+  "sourceId": "iapp-global-ai-legislation",
+  "requestedUrl": "https://iapp.org/resources/article/global-ai-legislation-tracker",
+  "finalUrl": "https://iapp.org/resources/article/global-ai-legislation-tracker",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:17:58Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "af15eab892551d98cbfbfb858dbe7d38d8e95ff0873a6f781c45f492fecd4f05",
+  "bytesStored": 319982,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Global AI Law and Policy Tracker | IAPP",
+  "bodyFile": "iapp-global-ai-legislation.body.html",
+  "extractFile": "iapp-global-ai-legislation.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

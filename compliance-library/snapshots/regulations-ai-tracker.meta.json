@@ -1,0 +1,20 @@
+{
+  "sourceId": "regulations-ai-tracker",
+  "requestedUrl": "https://regulations.ai/regulations/tracker",
+  "finalUrl": null,
+  "httpStatus": null,
+  "fetchedAt": "2026-12-16T16:18:00Z",
+  "contentType": null,
+  "sha256": null,
+  "bytesStored": 0,
+  "truncated": false,
+  "robots": "robots-disallow",
+  "flags": [
+    "robots-disallow"
+  ],
+  "error": "Skipped because robots.txt disallows this user agent. The URL stays in the index.",
+  "pageTitle": null,
+  "bodyFile": null,
+  "extractFile": "regulations-ai-tracker.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

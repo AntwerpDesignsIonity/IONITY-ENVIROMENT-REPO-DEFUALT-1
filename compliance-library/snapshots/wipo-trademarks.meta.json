@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-trademarks",
+  "requestedUrl": "https://www.wipo.int/en/web/trademarks",
+  "finalUrl": "https://www.wipo.int/en/web/trademarks",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:33Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "0cf24956f993443d1e670fcb56d281bf8feb36b21ad2ceea8d0cfc64dd211310",
+  "bytesStored": 106666,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Trademarks",
+  "bodyFile": "wipo-trademarks.body.html",
+  "extractFile": "wipo-trademarks.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

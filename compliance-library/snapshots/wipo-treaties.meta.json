@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-treaties",
+  "requestedUrl": "https://www.wipo.int/en/web/treaties",
+  "finalUrl": "https://www.wipo.int/en/web/treaties",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:25Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "7d435b0e86e5830c0c59d31316534df445990ce6d1a3b0ee03dfc8e5019235e2",
+  "bytesStored": 122680,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "WIPO-Administered Treaties",
+  "bodyFile": "wipo-treaties.body.html",
+  "extractFile": "wipo-treaties.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

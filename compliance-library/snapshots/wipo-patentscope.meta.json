@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-patentscope",
+  "requestedUrl": "https://patentscope.wipo.int/search/",
+  "finalUrl": "https://patentscope.wipo.int/search/en/search.jsf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:34Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "1f4b8027addd489466879526a642d255d583301007b39a4b059784d647b7ea15",
+  "bytesStored": 52213,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "WIPO - Search International and National Patent Collections",
+  "bodyFile": "wipo-patentscope.body.html",
+  "extractFile": "wipo-patentscope.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

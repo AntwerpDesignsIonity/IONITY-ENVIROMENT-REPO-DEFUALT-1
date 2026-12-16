@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-copyright",
+  "requestedUrl": "https://www.wipo.int/en/web/copyright",
+  "finalUrl": "https://www.wipo.int/en/web/copyright",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:30Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "4a3ad021f5f1537bbe52a1830b45d43b75eae070db0b3a9003fa563c88c10258",
+  "bytesStored": 165725,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Copyright",
+  "bodyFile": "wipo-copyright.body.html",
+  "extractFile": "wipo-copyright.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

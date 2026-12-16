@@ -1,0 +1,20 @@
+{
+  "sourceId": "eu-ai-office",
+  "requestedUrl": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+  "finalUrl": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:17:50Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "6c4c8a762000e8c11b079e7ef6a03f2464f9fe3df05b386823ceba646a8e8b19",
+  "bytesStored": 84323,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "European AI Office | Shaping Europe\u2019s digital future",
+  "bodyFile": "eu-ai-office.body.html",
+  "extractFile": "eu-ai-office.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

@@ -1,0 +1,20 @@
+{
+  "sourceId": "edpb-guidelines",
+  "requestedUrl": "https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en",
+  "finalUrl": "https://www.edpb.europa.eu/public-consultations_en",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:54Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "7c10e6c817cd41aa5ce82990591c5386c16d91689da0a0b2deef415286a039d7",
+  "bytesStored": 64493,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "Public consultations | European Data Protection Board",
+  "bodyFile": "edpb-guidelines.body.html",
+  "extractFile": "edpb-guidelines.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

@@ -1,0 +1,20 @@
+{
+  "sourceId": "popia-gazette-pdf",
+  "requestedUrl": "https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf",
+  "finalUrl": "https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:40Z",
+  "contentType": "application/pdf",
+  "sha256": "148e8d014a41926f2c4c596074a1dd5f7b75735fcd3e8b7ae5edfadbb7f5d212",
+  "bytesStored": 394447,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": null,
+  "bodyFile": "popia-gazette-pdf.body.pdf",
+  "extractFile": "popia-gazette-pdf.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

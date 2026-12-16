@@ -1,0 +1,20 @@
+{
+  "sourceId": "uk-ico-ai",
+  "requestedUrl": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/",
+  "finalUrl": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:59Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "3974d9f783cb2c61b82e14f18d1a023f65a95aa7ae6af6a7f06ef97f65f026d5",
+  "bytesStored": 47540,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Guidance on AI and data protection | ICO",
+  "bodyFile": "uk-ico-ai.body.html",
+  "extractFile": "uk-ico-ai.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

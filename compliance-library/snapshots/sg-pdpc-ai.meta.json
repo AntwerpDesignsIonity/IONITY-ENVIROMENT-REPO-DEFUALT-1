@@ -1,0 +1,20 @@
+{
+  "sourceId": "sg-pdpc-ai",
+  "requestedUrl": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/singapores-approach-to-ai-governance",
+  "finalUrl": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/singapores-approach-to-ai-governance",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:19:01Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "08bf3b5834ce02af3fa63de96a1d56517766f8e5f72cc3ccb90236450b7854f3",
+  "bytesStored": 204965,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "PDPC | Singapore\u2019s Approach to AI Governance",
+  "bodyFile": "sg-pdpc-ai.body.html",
+  "extractFile": "sg-pdpc-ai.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

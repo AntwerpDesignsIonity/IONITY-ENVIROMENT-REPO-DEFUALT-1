@@ -1,0 +1,20 @@
+{
+  "sourceId": "eu-ai-act-eurlex",
+  "requestedUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+  "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+  "httpStatus": 202,
+  "fetchedAt": "2026-12-16T16:17:48Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "fd26e580ba83bf48d8568546816dc3e8d6d33a6fbc77ea15e8b5b81cbb19d764",
+  "bytesStored": 2035,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "blocked"
+  ],
+  "error": null,
+  "pageTitle": null,
+  "bodyFile": "eu-ai-act-eurlex.body.html",
+  "extractFile": "eu-ai-act-eurlex.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

@@ -1,0 +1,20 @@
+{
+  "sourceId": "oecd-ai-principles",
+  "requestedUrl": "https://oecd.ai/en/ai-principles",
+  "finalUrl": "https://oecd.ai/en/ai-principles",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:17:57Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "3a6ed1afcc380283b54bf71d63b6753a1bc09cff73f6e59661a6b6217e071f8f",
+  "bytesStored": 138434,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "AI Principles Overview - OECD.AI",
+  "bodyFile": "oecd-ai-principles.body.html",
+  "extractFile": "oecd-ai-principles.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

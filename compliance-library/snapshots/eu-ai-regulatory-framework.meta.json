@@ -1,0 +1,20 @@
+{
+  "sourceId": "eu-ai-regulatory-framework",
+  "requestedUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+  "finalUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:17:52Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "e600660357188eab66861fcca35c51df94b61d924e6be487cb45b8064da8852e",
+  "bytesStored": 96774,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "AI Act | Shaping Europe\u2019s digital future",
+  "bodyFile": "eu-ai-regulatory-framework.body.html",
+  "extractFile": "eu-ai-regulatory-framework.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

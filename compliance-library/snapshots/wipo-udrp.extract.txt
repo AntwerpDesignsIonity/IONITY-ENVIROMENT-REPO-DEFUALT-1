@@ -1,0 +1,159 @@
+Domain Name Disputes Skip to Main Content
+About Intellectual Property IP Training Respect for IP IP Outreach IP for… IP and... IP in... Patent & Technology Information Trademark Information Design Information Geographical Indication Information Plant Variety Information (UPOV) IP Laws, Treaties & Judgments IP Resources IP Reports Patent Protection Trademark Protection Design Protection Geographical Indication Protection Plant Variety Protection (UPOV) IP Dispute Resolution IP Office Business Solutions Paying for IP Services Negotiation & Decision-Making IP Cooperation Innovation Support Public-Private Partnerships The Organization WIPO and Artificial Intelligence Working at WIPO Accountability Patents Trademarks Designs Geographical Indications Copyright Trade Secrets Future of IP WIPO Academy Workshops & Seminars IP Enforcement WIPO ALERT Raising Awareness World IP Day WIPO Magazine Case Studies & Success Stories IP News WIPO Awards Business Women Universities Indigenous Peoples Judiciaries Youth Examiners Innovation Ecosystems Economics Finance Intangible Assets Global Health Climate Change Competition Policy Sustainable Development Goals Genetic Resources, Traditional Knowledge and Traditional Cultural Expressions Frontier Technologies Mobile Applications Sports Tourism Music Fashion PATENTSCOPE Patent Analytics International Patent Classification ARDI – Research for Innovation ASPI – Specialized Patent Information Global Brand Database Madrid Monitor Article 6ter Express Database Nice Classification Vienna Classification Global Design Database International Designs Bulletin Hague Express Database Locarno Classification Lisbon Express Database Global Brand Database for GIs PLUTO Plant Variety Database GENIE Database WIPO-Administered Treaties WIPO Lex - IP Laws, Treaties & Judgments WIPO Standards IP Statistics WIPO Pearl (Terminology) WIPO Publications Country IP Profiles WIPO Knowledge Center World Intangible Investment Highlights WIPO Technology Trends Global Innovation Index World Intellectual Property Report PCT – The International Patent System ePCT Budapest – The International Microorganism Deposit System Madrid – The International Trademark System eMadrid Article 6ter (armorial bearings, flags, state emblems) Hague – The International Design System eHague Lisbon – The International System of Appellations of Origin and Geographical Indications eLisbon UPOV PRISMA Mediation Arbitration Expert Determination Domain Name Disputes Centralized Access to Search and Examination (CASE) Digital Access Service (DAS) WIPO Pay WIPO Wallet WIPO Assemblies Standing Committees Calendar of Meetings WIPO Webcast WIPO Official Documents Development Agenda Tailored Initiatives & Projects Collaborative Forums & Dialogues Innovation, Creativity and Development Acceleration Program IP for Impact National IP & Innovation Strategies Cooperation Hub Technology and Innovation Support Centers (TISC) Technology Transfer Inventor Assistance Program IP Commercialization WIPO GREEN WIPO's Pat-INFORMED Accessible Books Consortium WIPO for Creators Member States Observers Director General Activities by Unit External Offices Global Forum on IP and AI AI Infrastructure Interchange AI Tools & Services Staff Positions Affiliated Personnel Positions Procurement Results & Budget Financial Reporting Oversight
+Domain Name Dispute Resolution
+When your brand is misused to deceive consumers online (also known as "cybersquatting"), WIPO – the global leader in domain name dispute resolution – can help you reclaim the infringing domain name using an online enforcement tool called the UDRP or a national "ccTLD" variant.
+arrow_right How do I know if I should use the UDRP or a ccTLD policy?
+The UDRP applies to all domain names in gTLDs (e.g., .COM, .NET, and .ORG) including new gTLDs (e.g., .APP, .SITE, .在线)
+Many ccTLDs have also adopted the UDRP , and these disputes can be combined with a gTLD case if the registrant is the same:
+.AG, .AI, .AS, .BM, .BS, .BZ, .CC, .CD, .CO, .CV, .CY, .DJ, .EC, .FJ, .FM, .GA, .GD, .GT, .KI, .LA, .LC, .MD, .ME, .MG, .MW, .NR, .NU, .PA, .PK, .PN, .PR, .PW, .RO, .SC, .SL, .SN, .SO, .TJ, .TT, .TV, .UG, .VE, .VG, and .WS
+Some ccTLDs have adopted a variation of the UDRP , and these cases must be filed using specific ccTLD policy:
+.AC, .AD, .AE (and امارات.), .AO, .AU, .BH (and البحرين.), .BO, .BR, .CH, .CN (and .中国), .CR, .DO, .EU (and .ею and .ευ), .ES, .FR, .GE, .HN, .HT, .IE, .IO, .IR, .LI, .LV, .MA, .MP, .MX, .NL, .PE, .PH, .PL, .PM, .PY, .QA (and قطر.), .RE, .RW, .SA (and السعودية.), .SE, .SH, .TM, .TF, .TZ, .UA, .WF and .YT
+For more information on ccTLDs that use WIPO's case administration services and information on the specific local difference compared to the UDRP, visit WIPO's page on Domain Name Dispute Resolution Service for Country Code Top Level Domains (ccTLDs) .
+You can file a UDRP or a ccTLD complaint by email or using our Online Form .
+arrow_right How do I file or defend a case?
+The main steps to file a Complaint are:
+arrow_right 1. Research the domain name registration details and the domain name status
+Find out the Registrar for the domain name using ICANN's Registration Data Lookup Tool .
+Conduct a "WHOIS" search using ICANN's RDRS tool or on the Registrar's website. For more information, visit our Q&A: domain name WHOIS data and the UDRP webpage.
+Check if the domain name has expired or will expire soon. For more information, visit our Q&A: domain name expiry and the UDRP webpage.
+Check the language of the registration agreement for a domain name. For more information, visit our Q&A: language of proceedings and the UDRP webpage.
+arrow_right 2. Review the UDRP, UDRP Rules, and WIPO Supplemental Rules
+Consult the UDRP , UDRP Rules , and WIPO Supplemental Rules
+Consult the WIPO Overview of WIPO Panel Views on Select UDRP Questions (“WIPO Overview 3.1”) which summarizes the consensus views of panelists who have decided UDRP cases on most major topics. WIPO also provides a Legal Index of WIPO UDRP Panel Decisions
+File size and format specifications for the Complaint are set out in WIPO Supplemental Rules
+For “consolidated” complaints involving multiple domain names, complete the following WIPO UDRP consolidation worksheet to assist in the consideration of your request. For more complete information on consolidation, consult WIPO Overview 3.1 , section 4.11 .
+arrow_right 3. Gather evidence to support your case
+You must prove all three elements of the Policy: (1) that you have rights in your trademark [refer to WIPO Overview, section 1 ], (2) that the registrant has no rights in the domain name [refer to WIPO Overview, section 2 ], and (3) that the registrant has both registered and is using the domain name in bad faith [refer to WIPO Overview, section 3 ].
+Ensure that you have the necessary rights to file the complaint, e.g., trademark registrations in the name of the Complainant (be sure to attach copies of your trademark registration certificates).
+Be sure to provide evidence of bad faith registration and bad faith use (as applicable: attach screenshots of the offending website, fraudulent emails, prior correspondence with the registrant, etc.).
+arrow_right 4. Paying the filing fees
+We can only begin processing your case when we have received the filing fee.
+Once a Complaint has been registered, our administrative fees are nonrefundable.
+A breakdown of the fees is available on the WIPO Schedule of Fees .
+arrow_right 5. Submit the Complaint to WIPO
+Download a Model Complaint and submit it by email or using this Online Form .
+Send a copy to the Registrar, whose information can be found on the ICANN List of Accredited Registrars .
+Complaints filed outside working hours or on holidays or weekends will be processed the next working day.
+You will get an acknowledgement of receipt once your case is registered, and the filing fee is received.
+By submitting a Complaint, the Complainant agrees to be bound to the WIPO Data Privacy Notice .
+The main steps to filing a Response are:
+arrow_right 1. Identify yourself and let us know if you are represented by a lawyer [this is not a requirement; you can file a response yourself if you wish]
+You may request an additional 4 calendar days to submit your response.
+You may also request an additional extension that may be granted in exceptional cases further to paragraph 5(e) of the Rules.
+If you wish for the case to be over without submitting a Response, and you consent to transfer the domain name to the Complainant, you should complete and submit a Standard Settlement Form .
+For cases involving multiple disputed domain names, if you are not the registrant of all of the domain names, you should indicate which one(s) you are in control of. For more information, consult WIPO Overview, section 4.11.2 .
+arrow_right 2. Review the UDRP, UDRP Rules, and WIPO Supplemental Rules
+Consult the UDRP , UDRP Rules , and WIPO Supplemental Rules .
+Consult WIPO Overview, section 3.11 which summarizes the consensus views of panelists who have decided UDRP cases on most major topics. WIPO also provides a Legal Index of WIPO UDRP Panel Decisions .
+File size and format specifications for the Response are set out in WIPO Supplemental Rules .
+arrow_right 3. Gather evidence to support your case
+The burden of proof always remains on the Complainant.
+You only need to successfully rebut one of the three elements of the Complainant's case. You may do this by showing (i) that you are using (or plan to use) the domain name for a bona fide offering of goods or services (you may wish to attach a screenshot of your website), (ii) that you are commonly known by the domain name (e.g., by providing evidence of your identity), or (iii) that you are making a legitimate noncommercial or fair use of the domain name.
+You may also provide evidence that your domain name was registered in good faith before the complainant's trademark rights existed.
+If you believe the Complaint is being brought in bad faith, you may ask the Panel to make a finding of "Reverse Domain Name Hijacking".
+arrow_right 4. Regarding payment
+You are not required to make any payment if you agree with the Complainant's single-member panel selection.
+If you ask for a three-member panel, you must pay half of the filing fees (typically USD 2,000) and provide a list of three co-panelists in order of your preference. Refer to WIPO Domain Name Panelists List .
+A breakdown of the fees is available on the WIPO Schedule of Fees .
+arrow_right 5. Submit the Response to WIPO
+Download a Model Response and submit it by email or using this Online Form .
+Responses filed outside working hours or on holidays or weekends will be processed the next working day.
+You will get an acknowledgement of receipt once your response is received.
+By submitting a Response, the Respondent agrees to be bound to the WIPO Data Privacy Notice .
+Questions concerning filing requirements and payments may be sent by email to domain.info@wipo.int .
+arrow_right What are the fees?
+The fee for your case varies depending on the number of domain names involved in the dispute and on whether you or the Respondent request a single member or a three-member panel.
+The domain name registrant (Respondent) is not required to pay any fees unless it requests a three-member panel.
+For a case involving between 1 and 5 domain names decided by a single Panelist is USD 1,500.
+Find a more detailed fee breakdown
+arrow_right FAQs
+Frequently Asked Questions: Internet Domain Names
+Q&A: domain name WHOIS data and the UDRP
+Q&A: domain name expiry and the UDRP
+Q&A: language of proceedings and the UDRP webpage
+arrow_right Expedited Case Processing
+WIPO's Expedited Case Processing service delivers panel decisions in one-month from start to finish (filing to decision) in UDRP cases.
+Scam warning: If you receive a suspicious email concerning your domain name, claiming to be from WIPO, you may contact us or check our website where all domain name cases administered by WIPO are listed by case number.
+IMAGE: Getty Images/Sanjeri
+File a complaint
+File a response
+WIPO Domain Name Disputes
+IMAGE: iStock.com/Techa Tungateja
+UDRP Case filing tools
+Model Complaint [ DOCX ]
+Model Response [ DOCX ]
+Guide to the UDRP
+New WIPO Services
+Expedited Case Processing
+Early Case Termination
+Simplified Model Complaint
+IMAGE: iStock.com/Chor muang
+Research UDRP case law
+Jurisprudential Overview
+Legal index​​​​​​​
+Search
+Select UDRP-related court cases
+Legal Rights Objections (LRO)
+LRO under ICANN’s New gTLD Program
+WIPO Schedule of LRO Fees
+WIPO Model LRO Objection
+WIPO Model LRO Response
+country code Top-Level Domains (ccTLD)
+WIPO's ccTLD Program
+Guide to WIPO's services for ccTLDs
+Collaborating and growing brands digitally
+List of all ccTLD policies
+String Confusion Objections (SCO)
+SCO under ICANN’s New gTLD Program
+WIPO Schedule of SCO Fees
+WIPO Model SCO Objection
+WIPO Model SCO Response
+News
+All news
+New Dispute Resolution Services for .GF (French Guiana) and .MQ (Martinique)
+December 2, 2026
+ICANN’s 2026 New gTLD Program Reaches String Confirmation Day and Opens Objection Filing Period
+November 19, 2026
+ICANN New gTLD Program Advances to Reveal Day and Upcoming Objection Phase
+October 8, 2026
+Email updates
+Domain Name Decisions – Updates on domain name dispute decisions; and other WIPO Arbitration & Mediation Center news. Daily. ​​​​​​​ WIPO ADR Highlights – News and practice pointers on WIPO's services for resolving IP disputes outside courts. Quarterly.
+Sign up All WIPO newsletters
+Additional resources
+Filing resources
+UDRP
+UDRP Rules
+UDRP Supplemental Rules
+WIPO Overview 3.1
+WIPO Panelists
+Statistics
+New gTLDs
+Rights protection mechanisms (RPMs) for new gTLDs
+Legal Rights Objections under ICANN’s New gTLD Program (LROs)
+String Confusion Objections under ICANN’s New gTLD Program (SCOs)
+WIPO Observations on new gTLD dispute resolution mechanisms
+Further information
+WIPO Internet Domain Name Processes
+Selected WIPO Correspondence with ICANN
+gTLD Reports
+Generic Top Level Domains (gTLDs)
+Trademark Database Portal
+Contact us
+Arbitration and Mediation Center (Geneva) 34, chemin des Colombettes 1211 Geneva 20 Switzerland
+T +41 22 338 8247 or +41 800 888 549 (Free line within Switzerland) F +41 22 740 3700 or +41 800 888 550 (Free line within Switzerland) E domain.info@wipo.int
+Opening hours: 09:00 - 18:00 (CET)
+Arbitration and Mediation Center (Singapore) Maxwell Chambers Suites 28 Maxwell Road #02-14 Singapore 069120
+T +65 6225 2129 F +65 6225 3568 E domain.info@wipo.int
+Related links
+Alternative dispute resolution
+WIPO mediation , arbitration , expedited arbitration and expert determination services for resolving all other types of IP disputes under the WIPO Rules.
+Training and events
+WIPO Center events
+WIPO Academy online ADR course
+Bibliography on Domain Name Dispute Resolution
+Other IP services
+PCT System (patents)
+Madrid System (trademarks)
+Hague System (designs)
+Hidden
+https://www.wipo.int/contact/en/area.jsp?area=arbitration https://www.wipo.int/pressroom/en/ https://www.wipo.int/tools/en/disclaim.html https://www.wipo.int/en/web/privacy-policy https://www.wipo.int/en/web/accessibility https://www.wipo.int/en/web/sitemap https://www.wipo.int/en/web/newsletters https://www.wipo.int/en/web/podcasts https://www.wipo.int/en/web/news/rss

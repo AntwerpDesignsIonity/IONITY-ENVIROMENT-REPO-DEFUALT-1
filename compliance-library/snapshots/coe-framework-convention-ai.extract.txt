@@ -1,0 +1,1 @@
+Snapshot not treated as page content. Status: 403. Error: HTTP 403.

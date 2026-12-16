@@ -1,0 +1,20 @@
+{
+  "sourceId": "info-regulator-acts",
+  "requestedUrl": "https://inforegulator.org.za/acts/",
+  "finalUrl": "https://inforegulator.org.za/acts/",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:48Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "8417ff3d4d9a305136c4445c8eb4de3c376436e56a5bc74dd0ee76b73710ea25",
+  "bytesStored": 219112,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "Acts -SearchExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandToggle Menu CloseSearch",
+  "bodyFile": "info-regulator-acts.body.html",
+  "extractFile": "info-regulator-acts.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

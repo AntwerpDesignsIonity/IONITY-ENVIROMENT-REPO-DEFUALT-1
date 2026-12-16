@@ -1,0 +1,20 @@
+{
+  "sourceId": "oecd-ai-overview",
+  "requestedUrl": "https://oecd.ai/en/dashboards/overview",
+  "finalUrl": "https://oecd.ai/en/dashboards/overview",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:17:54Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "ec35eb249897c0e7ea9e7794b8dd082295bd7823d64844c03f23a273ddb2d0a0",
+  "bytesStored": 109251,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "Policies - OECD.AI",
+  "bodyFile": "oecd-ai-overview.body.html",
+  "extractFile": "oecd-ai-overview.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

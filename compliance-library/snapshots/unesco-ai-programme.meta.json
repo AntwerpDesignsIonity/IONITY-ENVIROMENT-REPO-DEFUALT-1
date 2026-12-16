@@ -1,0 +1,20 @@
+{
+  "sourceId": "unesco-ai-programme",
+  "requestedUrl": "https://www.unesco.org/en/artificial-intelligence",
+  "finalUrl": "https://www.unesco.org/en/artificial-intelligence",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:19:02Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "954a0bcfbcd7b12bc22bbc4af2352e786cbe014c88dfc29a1ab6addf6401fddb",
+  "bytesStored": 292279,
+  "truncated": false,
+  "robots": "robots-unchecked",
+  "flags": [
+    "initial"
+  ],
+  "error": null,
+  "pageTitle": "Artificial Intelligence and emerging technologies | UNESCO",
+  "bodyFile": "unesco-ai-programme.body.html",
+  "extractFile": "unesco-ai-programme.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}
