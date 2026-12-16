@@ -1,0 +1,20 @@
+{
+  "sourceId": "bakermckenzie-ai",
+  "requestedUrl": "https://www.bakermckenzie.com/en/insights/ai-governance-tracker",
+  "finalUrl": "https://www.bakermckenzie.com/en/insights/ai-governance-tracker",
+  "httpStatus": 429,
+  "fetchedAt": "2026-12-16T16:18:03Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "c4e6ee2becdf4087d6722a099380a09bf6f1dd02428054c2d2dc2853cd781dc9",
+  "bytesStored": 25201,
+  "truncated": false,
+  "robots": "robots-http-429",
+  "flags": [
+    "blocked"
+  ],
+  "error": "HTTP 429",
+  "pageTitle": null,
+  "bodyFile": "bakermckenzie-ai.body.html",
+  "extractFile": "bakermckenzie-ai.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

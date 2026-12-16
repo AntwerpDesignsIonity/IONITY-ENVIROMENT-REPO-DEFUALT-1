@@ -1,0 +1,20 @@
+{
+  "sourceId": "coe-convention-108",
+  "requestedUrl": "https://www.coe.int/en/web/data-protection/convention108-and-protocol",
+  "finalUrl": "https://www.coe.int/en/web/data-protection/convention108-and-protocol",
+  "httpStatus": 403,
+  "fetchedAt": "2026-12-16T16:18:56Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "aa3f9dde5dcbe2634f71fe043814324724bc4b615194d1c1041b2a676757e7bd",
+  "bytesStored": 5599,
+  "truncated": false,
+  "robots": "robots-http-403",
+  "flags": [
+    "blocked"
+  ],
+  "error": "HTTP 403",
+  "pageTitle": null,
+  "bodyFile": "coe-convention-108.body.html",
+  "extractFile": "coe-convention-108.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

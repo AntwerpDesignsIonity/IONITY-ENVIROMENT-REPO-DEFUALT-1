@@ -1,0 +1,20 @@
+{
+  "sourceId": "edpb",
+  "requestedUrl": "https://www.edpb.europa.eu/edpb_en",
+  "finalUrl": "https://www.edpb.europa.eu/home_en",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:52Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "e8109be8e435c231a0c37d2a2c751e8011c8ecf43467c3bfa3c0b94d60495321",
+  "bytesStored": 49394,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "Home | European Data Protection Board",
+  "bodyFile": "edpb.body.html",
+  "extractFile": "edpb.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

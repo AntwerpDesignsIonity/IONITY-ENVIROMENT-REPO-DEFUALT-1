@@ -1,0 +1,20 @@
+{
+  "sourceId": "gdpr-eurlex",
+  "requestedUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "finalUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "httpStatus": 202,
+  "fetchedAt": "2026-12-16T16:18:51Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "ad0e3b95a170026337eb5fdf7479dac8e88919d9f86f3d535a3047fc1df5c8ed",
+  "bytesStored": 2035,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "blocked"
+  ],
+  "error": null,
+  "pageTitle": null,
+  "bodyFile": "gdpr-eurlex.body.html",
+  "extractFile": "gdpr-eurlex.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

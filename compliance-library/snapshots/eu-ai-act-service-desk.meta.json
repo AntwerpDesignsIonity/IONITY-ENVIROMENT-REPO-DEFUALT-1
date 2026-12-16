@@ -1,0 +1,20 @@
+{
+  "sourceId": "eu-ai-act-service-desk",
+  "requestedUrl": "https://ai-act-service-desk.ec.europa.eu/en",
+  "finalUrl": "https://ai-act-service-desk.ec.europa.eu/en",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:17:53Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "116ebae0664a579eb3ece1948cf7cf5f4fbed51173f3b5d388885ed442321d93",
+  "bytesStored": 38443,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "AI Act Single Information Platform | AI Act Service Desk",
+  "bodyFile": "eu-ai-act-service-desk.body.html",
+  "extractFile": "eu-ai-act-service-desk.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

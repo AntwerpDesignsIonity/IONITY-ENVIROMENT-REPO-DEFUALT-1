@@ -1,0 +1,20 @@
+{
+  "sourceId": "nist-ai-rmf",
+  "requestedUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
+  "finalUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:58Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "8c973b8d70733f4b7c024dff6b4a3c65fecafc11d5b0e562ed8fd38666b03f02",
+  "bytesStored": 90493,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "SI Risk Management Framework | NISTLock",
+  "bodyFile": "nist-ai-rmf.body.html",
+  "extractFile": "nist-ai-rmf.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

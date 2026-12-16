@@ -1,0 +1,88 @@
+Policies - OECD.AI
+Going Digital DPP
+Blog Live data Policies and initiatives Priority issues
+Tools
+Resources
+About
+Search
+AI Risk & Accountability
+AI has risks and all actors must be accountable.
+AI, Data & Privacy
+Data and privacy are primary policy issues for AI.
+Generative AI
+Managing the risks and benefits of generative AI.
+Future of Work
+How AI can and will affect workers and working environments
+AI Incidents
+To manage risks, governments must track and understand AI incidents and hazards.
+AI in Government
+Governments are not only AI regulators and investors, but also developers and users.
+Data Governance
+Expertise on data governance to promote its safe and faire use in AI
+Responsible AI
+The responsible development, use and governance of human-centred AI systems
+Innovation & Commercialisation
+How to drive cooperation on AI and transfer research results into products
+AI Compute
+AI computing capacities and their environmental impact.
+AI & Health
+AI can help health systems overcome their most urgent challenges.
+AI Futures
+AI’s potential futures.
+WIPS
+Programme on Work, Innovation, Productivity and Skills in AI.
+AI Policy Toolkit
+Map your AI policy landscape, identify priorities and explore policy examples
+Catalogue Tools & Metrics
+Explore tools & metrics to build and deploy AI systems that are trustworthy.
+AIM: AI Incidents and Hazards Monitor
+Gain valuable insights on global AI incidents and hazards.
+The Hiroshima AI Reporting Framework
+Organisations developing advanced AI systems can participate by submitting a report. By sharing information, they will facilitate transparency and comparability of risk mitigation measures.
+OECD.AI Index
+The OECD.AI Index assesses countries' progress in implementing the OECD Recommendation on AI
+OECD AI Principles
+The first IGO standard to promote innovative and trustworthy AI
+Policy areas
+Browse OECD work related to AI across policy areas.
+Papers & Publications
+OECD and GPAI publications on AI, including the OECD AI Papers Series.
+Videos
+Watch videos about AI policy the issues that matter most.
+Context
+AI is already a crucial part of most people’s daily routines.
+About OECD.AI
+OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.
+About GPAI
+The GPAI initiative and OECD member countries’ work on AI joined forces under the GPAI brand to create an integrated partnership.
+Community of Experts
+Experts from around the world advise GPAI and contribute to its work.
+Partners
+OECD.AI works closely with many partners.
+Home
+Policies and initiatives
+The OECD.AI Policy Navigator
+Our policy navigator is a living repository from more than 80 jurisdictions and organisations. Use the filters to browse initiatives and find what you are looking for.
+Overview National International All initiatives
+The OECD.AI Policy Navigator is a central resource for tracking public AI policies
+As AI evolves, tracking global policies and regulations is more important than ever. Governments respond in various ways by adapting laws, creating new rules, and managing the risks and opportunities associated with AI. The navigator gives a global overview of what is being done worldwide by providing a central resource of public AI policies and initiatives. It is a vital tool for policymakers to collaborate, help identify key trends, and inform decision-making across countries and organisations.
+Experts and national contributors regularly update the OECD.AI Policy Navigator
+The navigator is a live database updated regularly by official contact points from countries and international organisations and OECD.AI experts. Users can see who submitted or updated each entry and when.
+National AI initiatives and policies by country
+Each territory has a dedicated page that presents overall strategies, initiatives, policies and more.
+See all country initiatives
+AI initiatives from international organisations or fora
+Along with national AI policies and initiatives, the database provides those elaborated by and within international organisations.
+See all international organisations and fora
+All AI initiatives and policies
+Explore all initiatives and policies the database has to offer.
+See all initiatives
+Is your country working on AI policies and initiatives that we haven't listed? We'd love to hear from you! Please contact us here
+Please cite as: OECD.AI (2025), OECD.AI Policy Navigator, accessed on 16/12/2026, https://oecd.ai/dashboards .
+Receive the OECD's artificial intelligence newsletter!
+Sign up with Linkedin
+© 2026 OECD. All rights reserved
+Home
+Terms & conditions
+Privacy policy
+Follow us on:

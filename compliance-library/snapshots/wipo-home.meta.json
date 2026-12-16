@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-home",
+  "requestedUrl": "https://www.wipo.int/en/web/wipo",
+  "finalUrl": "https://www.wipo.int/en/web/wipo",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:24Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "d7b1b3fc5f7cfd8c6509c8de473bb60ed4f953804fd1536273ffd784908d235f",
+  "bytesStored": 85071,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "index",
+  "bodyFile": "wipo-home.body.html",
+  "extractFile": "wipo-home.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

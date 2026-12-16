@@ -1,0 +1,20 @@
+{
+  "sourceId": "brazil-anpd",
+  "requestedUrl": "https://www.gov.br/anpd/pt-br",
+  "finalUrl": "https://www.gov.br/anpd/pt-br",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:19:12Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "83c50b1db665e2c8239e3f0722a86cf2fdcf52fc13199f2f7d88f15a3ae43812",
+  "bytesStored": 442429,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Ag\u00eancia Nacional de Prote\u00e7\u00e3o de Dados - InicialPortal Gov.br",
+  "bodyFile": "brazil-anpd.body.html",
+  "extractFile": "brazil-anpd.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

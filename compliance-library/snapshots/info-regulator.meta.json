@@ -1,0 +1,20 @@
+{
+  "sourceId": "info-regulator",
+  "requestedUrl": "https://inforegulator.org.za/",
+  "finalUrl": "https://inforegulator.org.za/",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:44Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "f9494aa16d593800ccea976a143032366888f4cb95caf47f859ae1c2cc994c2a",
+  "bytesStored": 237889,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "Home -SearchExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandToggle Menu CloseSearch",
+  "bodyFile": "info-regulator.body.html",
+  "extractFile": "info-regulator.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

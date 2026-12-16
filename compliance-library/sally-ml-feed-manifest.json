@@ -1,0 +1,550 @@
+{
+  "name": "Ionity Sally compliance library feed",
+  "description": "Metadata feed for the in-repo global compliance library. sally.ionity.co.za is not in this repository, so this file is the feed the site can point at later. No reminder webhook is configured.",
+  "trackedSources": [
+    {
+      "id": "eu-ai-act-eurlex",
+      "title": "Regulation (EU) 2024/1689 \u2014 Artificial Intelligence Act (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "jurisdiction": "European Union",
+      "topic": "ai",
+      "attribution": "EUR-Lex, Publications Office of the European Union",
+      "indexStatus": "blocked",
+      "httpStatus": 202,
+      "contentSha256": "fd26e580ba83bf48d8568546816dc3e8d6d33a6fbc77ea15e8b5b81cbb19d764",
+      "lastFetchedIso": "2026-12-16T16:17:48Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "eu-ai-act-eli",
+      "title": "Regulation (EU) 2024/1689 \u2014 Official Journal (ELI)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "jurisdiction": "European Union",
+      "topic": "ai",
+      "attribution": "EUR-Lex, Official Journal of the European Union",
+      "indexStatus": "blocked",
+      "httpStatus": 202,
+      "contentSha256": "c95f3504d5107da6cf24671707ec9d91ceed14dfea83494ae8d8ea68db11274d",
+      "lastFetchedIso": "2026-12-16T16:17:49Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "eu-ai-office",
+      "title": "European AI Office",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office",
+      "jurisdiction": "European Union",
+      "topic": "ai",
+      "attribution": "European Commission, Directorate-General for Communications Networks, Content and Technology",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "6c4c8a762000e8c11b079e7ef6a03f2464f9fe3df05b386823ceba646a8e8b19",
+      "lastFetchedIso": "2026-12-16T16:17:50Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "eu-ai-regulatory-framework",
+      "title": "AI Act \u2014 European Commission policy page",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "jurisdiction": "European Union",
+      "topic": "ai",
+      "attribution": "European Commission",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "e600660357188eab66861fcca35c51df94b61d924e6be487cb45b8064da8852e",
+      "lastFetchedIso": "2026-12-16T16:17:52Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "eu-ai-act-service-desk",
+      "title": "AI Act Single Information Platform",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en",
+      "jurisdiction": "European Union",
+      "topic": "ai",
+      "attribution": "European Commission",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "116ebae0664a579eb3ece1948cf7cf5f4fbed51173f3b5d388885ed442321d93",
+      "lastFetchedIso": "2026-12-16T16:17:53Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "oecd-ai-overview",
+      "title": "OECD.AI dashboards",
+      "url": "https://oecd.ai/en/dashboards/overview",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "OECD.AI Policy Observatory",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "ec35eb249897c0e7ea9e7794b8dd082295bd7823d64844c03f23a273ddb2d0a0",
+      "lastFetchedIso": "2026-12-16T16:17:54Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "oecd-ai-principles",
+      "title": "OECD AI Principles",
+      "url": "https://oecd.ai/en/ai-principles",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "OECD",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "3a6ed1afcc380283b54bf71d63b6753a1bc09cff73f6e59661a6b6217e071f8f",
+      "lastFetchedIso": "2026-12-16T16:17:57Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "iapp-global-ai-legislation",
+      "title": "IAPP Global AI Legislation Tracker",
+      "url": "https://iapp.org/resources/article/global-ai-legislation-tracker",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "International Association of Privacy Professionals (IAPP)",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "af15eab892551d98cbfbfb858dbe7d38d8e95ff0873a6f781c45f492fecd4f05",
+      "lastFetchedIso": "2026-12-16T16:17:58Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "regulations-ai-tracker",
+      "title": "regulations.ai regulatory tracker",
+      "url": "https://regulations.ai/regulations/tracker",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "regulations.ai",
+      "indexStatus": "skipped-robots",
+      "httpStatus": null,
+      "contentSha256": null,
+      "lastFetchedIso": "2026-12-16T16:18:00Z",
+      "flags": [
+        "robots-disallow"
+      ]
+    },
+    {
+      "id": "whitecase-ai-watch",
+      "title": "White & Case AI Watch: Global Regulatory Tracker",
+      "url": "https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "White & Case LLP",
+      "indexStatus": "blocked",
+      "httpStatus": 403,
+      "contentSha256": "e0855ea687d339f4b6b27061839af416c04ffd59a2b923becd0f6dfcf898ca83",
+      "lastFetchedIso": "2026-12-16T16:18:02Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "bakermckenzie-ai",
+      "title": "Baker McKenzie AI governance tracker",
+      "url": "https://www.bakermckenzie.com/en/insights/ai-governance-tracker",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "Baker McKenzie",
+      "indexStatus": "blocked",
+      "httpStatus": 429,
+      "contentSha256": "c4e6ee2becdf4087d6722a099380a09bf6f1dd02428054c2d2dc2853cd781dc9",
+      "lastFetchedIso": "2026-12-16T16:18:03Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "dlapiper-data-protection",
+      "title": "DLA Piper \u2014 Data Protection Laws of the World",
+      "url": "https://www.dlapiperdataprotection.com/",
+      "jurisdiction": "International",
+      "topic": "privacy",
+      "attribution": "DLA Piper",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "e57dcd1cacc7c124054764b5cfede405c9fd952c3c2386bd04ef83eeee91b72a",
+      "lastFetchedIso": "2026-12-16T16:18:20Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "ungm-wipo",
+      "title": "UNGM notices \u2014 WIPO individual consultants",
+      "url": "https://www.ungm.org/public/notice?organization=wipo&type=IndividualConsultant",
+      "jurisdiction": "International",
+      "topic": "procurement",
+      "attribution": "United Nations Global Marketplace (UNGM); filter: WIPO, individual consultant",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "4cef54878e8dd3f7b190677954d689d3a99ebbda192b56209ecec8955b6ffebb",
+      "lastFetchedIso": "2026-12-16T16:18:22Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-home",
+      "title": "WIPO public portal",
+      "url": "https://www.wipo.int/en/web/wipo",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "d7b1b3fc5f7cfd8c6509c8de473bb60ed4f953804fd1536273ffd784908d235f",
+      "lastFetchedIso": "2026-12-16T16:18:24Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-treaties",
+      "title": "WIPO-administered treaties",
+      "url": "https://www.wipo.int/en/web/treaties",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "7d435b0e86e5830c0c59d31316534df445990ce6d1a3b0ee03dfc8e5019235e2",
+      "lastFetchedIso": "2026-12-16T16:18:25Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-lex",
+      "title": "WIPO Lex",
+      "url": "https://www.wipo.int/en/web/wipolex",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "29f2eb025650a38be40550a458177dd8be5444e5776be478b73208283e8259b2",
+      "lastFetchedIso": "2026-12-16T16:18:27Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-udrp",
+      "title": "WIPO domain-name disputes (UDRP)",
+      "url": "https://www.wipo.int/en/web/amc/domain-name-disputes/index",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "WIPO Arbitration and Mediation Center",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "353d5f40225a4f43e1c8f6afbbac69f59f36c8ae17fd0619eb31bfc231e76024",
+      "lastFetchedIso": "2026-12-16T16:18:28Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-copyright",
+      "title": "WIPO copyright portal",
+      "url": "https://www.wipo.int/en/web/copyright",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "4a3ad021f5f1537bbe52a1830b45d43b75eae070db0b3a9003fa563c88c10258",
+      "lastFetchedIso": "2026-12-16T16:18:30Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-patents",
+      "title": "WIPO patents portal",
+      "url": "https://www.wipo.int/en/web/patents",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "27fad9dcb7b05cb4886f59e3c32be19c8b3265afb4c15f257345e15a36d00665",
+      "lastFetchedIso": "2026-12-16T16:18:31Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-trademarks",
+      "title": "WIPO trademarks portal",
+      "url": "https://www.wipo.int/en/web/trademarks",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "0cf24956f993443d1e670fcb56d281bf8feb36b21ad2ceea8d0cfc64dd211310",
+      "lastFetchedIso": "2026-12-16T16:18:33Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "wipo-patentscope",
+      "title": "PATENTSCOPE",
+      "url": "https://patentscope.wipo.int/search/",
+      "jurisdiction": "International",
+      "topic": "intellectual-property",
+      "attribution": "World Intellectual Property Organization",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "1f4b8027addd489466879526a642d255d583301007b39a4b059784d647b7ea15",
+      "lastFetchedIso": "2026-12-16T16:18:34Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "popia-govza",
+      "title": "Protection of Personal Information Act 4 of 2013",
+      "url": "https://www.gov.za/documents/protection-personal-information-act",
+      "jurisdiction": "South Africa",
+      "topic": "privacy",
+      "attribution": "South African Government (gov.za)",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "fa4db4ea05e826d352f1a0eb78da0ac1ffa25a17d42bcf623283381745dca4a2",
+      "lastFetchedIso": "2026-12-16T16:18:37Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "popia-gazette-pdf",
+      "title": "POPIA \u2014 Government Gazette PDF (Act 4 of 2013)",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013popi.pdf",
+      "jurisdiction": "South Africa",
+      "topic": "privacy",
+      "attribution": "Government Gazette No. 37067, 26 November 2013, via gov.za",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "148e8d014a41926f2c4c596074a1dd5f7b75735fcd3e8b7ae5edfadbb7f5d212",
+      "lastFetchedIso": "2026-12-16T16:18:40Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "info-regulator",
+      "title": "Information Regulator (South Africa)",
+      "url": "https://inforegulator.org.za/",
+      "jurisdiction": "South Africa",
+      "topic": "privacy",
+      "attribution": "Information Regulator (South Africa)",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "f9494aa16d593800ccea976a143032366888f4cb95caf47f859ae1c2cc994c2a",
+      "lastFetchedIso": "2026-12-16T16:18:44Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "info-regulator-acts",
+      "title": "Information Regulator \u2014 Acts",
+      "url": "https://inforegulator.org.za/acts/",
+      "jurisdiction": "South Africa",
+      "topic": "privacy",
+      "attribution": "Information Regulator (South Africa)",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "8417ff3d4d9a305136c4445c8eb4de3c376436e56a5bc74dd0ee76b73710ea25",
+      "lastFetchedIso": "2026-12-16T16:18:48Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "gdpr-eurlex",
+      "title": "Regulation (EU) 2016/679 \u2014 General Data Protection Regulation",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "jurisdiction": "European Union",
+      "topic": "privacy",
+      "attribution": "EUR-Lex, Official Journal of the European Union",
+      "indexStatus": "blocked",
+      "httpStatus": 202,
+      "contentSha256": "ad0e3b95a170026337eb5fdf7479dac8e88919d9f86f3d535a3047fc1df5c8ed",
+      "lastFetchedIso": "2026-12-16T16:18:51Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "edpb",
+      "title": "European Data Protection Board",
+      "url": "https://www.edpb.europa.eu/edpb_en",
+      "jurisdiction": "European Union",
+      "topic": "privacy",
+      "attribution": "European Data Protection Board",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "e8109be8e435c231a0c37d2a2c751e8011c8ecf43467c3bfa3c0b94d60495321",
+      "lastFetchedIso": "2026-12-16T16:18:52Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "edpb-guidelines",
+      "title": "EDPB guidelines, recommendations, and best practices",
+      "url": "https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en",
+      "jurisdiction": "European Union",
+      "topic": "privacy",
+      "attribution": "European Data Protection Board",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "7c10e6c817cd41aa5ce82990591c5386c16d91689da0a0b2deef415286a039d7",
+      "lastFetchedIso": "2026-12-16T16:18:54Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "coe-convention-108",
+      "title": "Council of Europe Convention 108 and its amending protocol",
+      "url": "https://www.coe.int/en/web/data-protection/convention108-and-protocol",
+      "jurisdiction": "International",
+      "topic": "privacy",
+      "attribution": "Council of Europe",
+      "indexStatus": "blocked",
+      "httpStatus": 403,
+      "contentSha256": "aa3f9dde5dcbe2634f71fe043814324724bc4b615194d1c1041b2a676757e7bd",
+      "lastFetchedIso": "2026-12-16T16:18:56Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "nist-ai-rmf",
+      "title": "NIST AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "jurisdiction": "United States",
+      "topic": "ai",
+      "attribution": "National Institute of Standards and Technology, U.S. Department of Commerce",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "8c973b8d70733f4b7c024dff6b4a3c65fecafc11d5b0e562ed8fd38666b03f02",
+      "lastFetchedIso": "2026-12-16T16:18:58Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "uk-ico-ai",
+      "title": "UK ICO \u2014 guidance on AI and data protection",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/",
+      "jurisdiction": "United Kingdom",
+      "topic": "ai",
+      "attribution": "Information Commissioner's Office (United Kingdom)",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "3974d9f783cb2c61b82e14f18d1a023f65a95aa7ae6af6a7f06ef97f65f026d5",
+      "lastFetchedIso": "2026-12-16T16:18:59Z",
+      "flags": [
+        "changed"
+      ]
+    },
+    {
+      "id": "sg-pdpc-ai",
+      "title": "Singapore PDPC \u2014 approach to AI governance",
+      "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/singapores-approach-to-ai-governance",
+      "jurisdiction": "Singapore",
+      "topic": "ai",
+      "attribution": "Personal Data Protection Commission, Singapore",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "08bf3b5834ce02af3fa63de96a1d56517766f8e5f72cc3ccb90236450b7854f3",
+      "lastFetchedIso": "2026-12-16T16:19:01Z",
+      "flags": [
+        "unchanged"
+      ]
+    },
+    {
+      "id": "unesco-ai-programme",
+      "title": "UNESCO artificial intelligence programme",
+      "url": "https://www.unesco.org/en/artificial-intelligence",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "UNESCO",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "954a0bcfbcd7b12bc22bbc4af2352e786cbe014c88dfc29a1ab6addf6401fddb",
+      "lastFetchedIso": "2026-12-16T16:19:02Z",
+      "flags": [
+        "initial"
+      ]
+    },
+    {
+      "id": "unesco-ai-ethics",
+      "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "UNESCO",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "31cb65f5d14e5963dbeddbe63ace16336d865e4dfd7305b53b1bb46bdf0e44ed",
+      "lastFetchedIso": "2026-12-16T16:19:08Z",
+      "flags": [
+        "initial"
+      ]
+    },
+    {
+      "id": "coe-framework-convention-ai",
+      "title": "Council of Europe Framework Convention on Artificial Intelligence",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+      "jurisdiction": "International",
+      "topic": "ai",
+      "attribution": "Council of Europe",
+      "indexStatus": "blocked",
+      "httpStatus": 403,
+      "contentSha256": "a8edbe2045ee2a32767a87a4a55011ec050ce39bd5604facfb7c526f4e21267e",
+      "lastFetchedIso": "2026-12-16T16:19:11Z",
+      "flags": [
+        "blocked"
+      ]
+    },
+    {
+      "id": "brazil-anpd",
+      "title": "Brazil ANPD \u2014 national data-protection authority",
+      "url": "https://www.gov.br/anpd/pt-br",
+      "jurisdiction": "Brazil",
+      "topic": "privacy",
+      "attribution": "Autoridade Nacional de Prote\u00e7\u00e3o de Dados (Governo do Brasil)",
+      "indexStatus": "indexed",
+      "httpStatus": 200,
+      "contentSha256": "83c50b1db665e2c8239e3f0722a86cf2fdcf52fc13199f2f7d88f15a3ae43812",
+      "lastFetchedIso": "2026-12-16T16:19:12Z",
+      "flags": [
+        "changed"
+      ]
+    }
+  ],
+  "syncPolicy": {
+    "refreshCadenceDays": 14,
+    "lastIndexedIso": "2026-12-16T16:17:48Z"
+  }
+}

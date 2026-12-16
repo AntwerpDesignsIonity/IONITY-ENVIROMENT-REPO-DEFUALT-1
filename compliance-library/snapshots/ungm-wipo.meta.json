@@ -1,0 +1,20 @@
+{
+  "sourceId": "ungm-wipo",
+  "requestedUrl": "https://www.ungm.org/public/notice?organization=wipo&type=IndividualConsultant",
+  "finalUrl": "https://www.ungm.org/public/notice?organization=wipo&type=IndividualConsultant",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:22Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "4cef54878e8dd3f7b190677954d689d3a99ebbda192b56209ecec8955b6ffebb",
+  "bytesStored": 149673,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Procurement opportunitiesOpens new tabOpens new tab",
+  "bodyFile": "ungm-wipo.body.html",
+  "extractFile": "ungm-wipo.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

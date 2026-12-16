@@ -1,0 +1,20 @@
+{
+  "sourceId": "unesco-ai-ethics",
+  "requestedUrl": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+  "finalUrl": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:19:08Z",
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "31cb65f5d14e5963dbeddbe63ace16336d865e4dfd7305b53b1bb46bdf0e44ed",
+  "bytesStored": 467815,
+  "truncated": false,
+  "robots": "robots-unchecked",
+  "flags": [
+    "initial"
+  ],
+  "error": null,
+  "pageTitle": "Recommendation on the Ethics of Artificial Intelligence - Legal Affairs",
+  "bodyFile": "unesco-ai-ethics.body.html",
+  "extractFile": "unesco-ai-ethics.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

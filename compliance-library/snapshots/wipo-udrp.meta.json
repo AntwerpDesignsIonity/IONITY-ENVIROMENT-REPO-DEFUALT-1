@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-udrp",
+  "requestedUrl": "https://www.wipo.int/en/web/amc/domain-name-disputes/index",
+  "finalUrl": "https://www.wipo.int/en/web/amc/domain-name-disputes/index",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:28Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "353d5f40225a4f43e1c8f6afbbac69f59f36c8ae17fd0619eb31bfc231e76024",
+  "bytesStored": 169005,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "Domain Name Disputes",
+  "bodyFile": "wipo-udrp.body.html",
+  "extractFile": "wipo-udrp.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

@@ -1,0 +1,20 @@
+{
+  "sourceId": "wipo-lex",
+  "requestedUrl": "https://www.wipo.int/en/web/wipolex",
+  "finalUrl": "https://www.wipo.int/en/web/wipolex",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:27Z",
+  "contentType": "text/html;charset=UTF-8",
+  "sha256": "29f2eb025650a38be40550a458177dd8be5444e5776be478b73208283e8259b2",
+  "bytesStored": 145374,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "changed"
+  ],
+  "error": null,
+  "pageTitle": "WIPO Lex \u2013 A Global IP Law Database",
+  "bodyFile": "wipo-lex.body.html",
+  "extractFile": "wipo-lex.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

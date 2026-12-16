@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="j_idt2">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta lang="en" http-equiv="Content-Type" content="text/html;charset=utf-8" charset="utf-8" />
+
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" />
+	
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+		<meta name="Description" content="This patent search tool allows you not only to search the PCT database of about 2 million International Applications but also the worldwide patent collections. This search facility features: flexible search syntax; automatic word stemming and relevance ranking; as well as graphical results." />
+		<meta name="Cache-Control" content="no-cache,no-store,must-revalidate" />
+		<meta name="Expires" content="0" />
+		<meta name="Pragma" content="no-cache" />
+	
+	<title>WIPO - Search International and National Patent Collections</title><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/theme.css.jsf?ln=primefaces-wipo" /><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/primefaces/fa/font-awesome.css.xhtml" /><script type="text/javascript" src="/search/javax.faces.resource/omnifaces.js.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC?ln=omnifaces&amp;v=2.6.9"></script><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/css/components.css.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC?ln=w-ps-cc" /><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/css/components.css.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC?ln=ps-cc" /><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/css/common/common.css.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" /><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/css/common/primefaces-custom.css.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" /><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/css/common/wfaces-custom.css.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" /><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/css/wipo/ps-ulf-compatibility.css.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" /><style type="text/css">
+			.search-editpanel.ps-editpanel .ps-editpanel--section--first-slot {
+				flex-grow: 1;
+			}
+	
+			.search-editpanel.ps-editpanel .ps-editpanel--section--second-slot {
+				flex-grow: 9999;
+			}
+		</style><link type="text/css" rel="stylesheet" href="/search/javax.faces.resource/primefaces/components.css.xhtml;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" /><script type="text/javascript" src="/search/javax.faces.resource/primefaces/jquery/jquery.js.xhtml;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"></script><script type="text/javascript" src="/search/javax.faces.resource/primefaces/core.js.xhtml;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"></script><script type="text/javascript" src="/search/javax.faces.resource/primefaces/components.js.xhtml;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"></script><script type="text/javascript" src="/search/javax.faces.resource/primefaces/jquery/jquery-plugins.js.xhtml;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"></script><script type="text/javascript" src="/search/javax.faces.resource/jsf.js.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC?ln=javax.faces"></script><script type="text/javascript" src="/search/javax.faces.resource/hotkey/hotkey.js.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC?ln=primefaces&amp;v=6.1"></script><style type="text/css">
+		/*	When the drawerTriggering element has a top/bottom padding/margin (as the mainmenu items), 
+			the position of the drawer must be updated correspondignly.*/
+		.settings-drawer.b-drawer.wf-drawer-fix-position {
+			top: -0.75rem;
+		}	
+	</style><style type="text/css">
+		/*	When the drawerTriggering element has a top/bottom padding/margin (as the mainmenu items), 
+			the position of the drawer must be updated correspondignly.*/
+		.feedback-drawer.b-drawer.wf-drawer-fix-position {
+			top: -0.75rem;
+		}
+		
+		.feedback-message {
+			margin-top: 1rem;
+		}
+	</style><style type="text/css">
+		/*	When the drawerTriggering element has a top/bottom padding/margin (as the mainmenu items), 
+			the position of the drawer must be updated correspondignly.*/
+		.feedback-drawer.b-drawer.wf-drawer-fix-position {
+			top: -0.75rem;
+		}
+	</style><script type="text/javascript">if(window.PrimeFaces){PrimeFaces.settings.locale='en';}</script>
+		<link href="/search/javax.faces.resource/w/css/wfaces.css.xhtml?v=1.0&amp;b=" rel="stylesheet" />
+
+
+
+
+	<script>
+		var APP_CTX='/search';
+	</script>
+		<script src="/search/javax.faces.resource/w/js/wfaces.js.xhtml?v=1.0&amp;b="></script><script type="text/javascript">
+		epctmsg.lbl_designations_specific="Specific";
+		epctmsg.lbl_designations_none="None";
+		epctmsg.lbl_designations_all="All";
+		epctmsg.lbl_designations_changeSelec="Change selection";
+		epctmsg.lbl_designations_chooseDesig="Choose specific designations";
+		epctmsg.no_results_text="No match for:";
+	</script><script type="text/javascript" src="/search/javax.faces.resource/js/psa.js.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"></script>
+			<script src="https://webcomponents.wipo.int/polyfills/webcomponents-loader.js"></script>
+	  		
+	  		<script src="https://webcomponents.wipo.int/wipo-navbar/wipo-navbar.js"></script><script type="text/javascript" src="/search/javax.faces.resource/js/components.js.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC?ln=w-ps-cc"></script></head><body dir="ltr">
+<div class="wf-overlayPanel"></div><div id="pageBlockUI" class="ui-blockui-content ui-widget ui-widget-content ui-corner-all ui-helper-hidden ui-shadow">
+	<div class="b-infobox b-infobox--has-spinner">
+	  <h4 class="b-infobox__title">
+	    Processing
+	  </h4>
+	  <div class="b-infobox__text">
+	    <p>
+	    	Please wait...
+	    </p>
+	  </div>
+	</div></div><script id="pageBlockUI_s" type="text/javascript">$(function(){PrimeFaces.cw("BlockUI","widget_pageBlockUI",{id:"pageBlockUI",block:"@(.b-page)"});});</script>
+<div class="b-page b-page--application">
+	<div class="b-navigation b-navigation--has-close"><wipo-navbar appId='app-0072' applicationName='PATENTSCOPE' applicationLink='/search/en' applicationCategory='patents' login='/search/wiposso/login' logout='/search/wiposso/logout' sso='unauthenticated' language='en' languageOptions='[{"code":"en","name":null,"link":null,"targetTab":null},{"code":"fr","name":null,"link":"/search/fr/search.jsf","targetTab":null},{"code":"de","name":null,"link":"/search/de/search.jsf","targetTab":null},{"code":"es","name":null,"link":"/search/es/search.jsf","targetTab":null},{"code":"pt","name":null,"link":"/search/pt/search.jsf","targetTab":null},{"code":"ru","name":null,"link":"/search/ru/search.jsf","targetTab":null},{"code":"ja","name":null,"link":"/search/ja/search.jsf","targetTab":null},{"code":"zh","name":null,"link":"/search/zh/search.jsf","targetTab":null},{"code":"ko","name":null,"link":"/search/ko/search.jsf","targetTab":null},{"code":"ar","name":null,"link":"/search/ar/search.jsf","targetTab":null}]' userOptions='[{"code":null,"name":"SESSION QUERIES","link":"/search/en/reg/user_session_queries.jsf","targetTab":"_self"},{"code":null,"name":"SAVED QUERIES ","link":"/search/en/reg/user_queries.jsf","targetTab":"_self"},{"code":null,"name":"MARKUSH BATCHES","link":"/search/en/chemc/batches.jsf","targetTab":"_self"},{"code":null,"name":"WATCHED APPLICATIONS","link":"/search/en/reg/watching.jsf","targetTab":"_self"}]' helpOptions='[{"code":"contact","name":null,"link":"https://www3.wipo.int/contact/en/area.jsp?area=patentscope-db","targetTab":null},{"code":"faq","name":null,"link":"https://www.wipo.int/patentscope/en/faqs_patentscope.html","targetTab":null}]' helpMore='[{"code":null,"name":"PATENTSCOPE USERS COMMUNITY","link":"https://www.linkedin.com/groups/9811620/","targetTab":"_blank"},{"code":null,"name":"PATENTSCOPE HELP","link":"/search/en/help/help.jsf","targetTab":"_self"},{"code":null,"name":"TERMS OF USE","link":"https://www.wipo.int/patentscope/en/data/terms_patentscope.html","targetTab":"_blank"},{"code":null,"name":"PRIVACY POLICY","link":"https://www.wipo.int/tools/en/privacy_policy-ipportal.html","targetTab":"_blank"}]' hide-search='true'><div style='background:black; height: 48px; width: 100%'></div></wipo-navbar>
+
+	<div class="ps-mainmenu--container">
+<form id="formMainMenu" name="formMainMenu" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="formMainMenu" value="formMainMenu" />
+
+	
+	
+			<div class="ps-mainmenu">
+
+				<div class="ps-mainmenu--item">
+				</div>
+				
+				<div class="ps-mainmenu--item">
+	
+	<div class="ps-drawer-trigger b-pointer b-pointer--is-toggle" aria-controls="feedback_drawer"><a id="formMainMenu:feedbackLink" href="#" onclick="mojarra.ab(this,event,'action',0,'feedbackForm');return false">Feedback</a>
+	</div>
+				</div>
+			
+				<div class="ps-mainmenu--item">
+		<button id="formMainMenu:triggerSearchMenu" class="ps-plain-button " type="button">Search
+			<span class="icon-wrapper small-arrow-down-icon"></span>
+		</button><div id="formMainMenu:j_idt104" class="ui-menu ui-menu-dynamic ui-widget ui-widget-content ui-corner-all ui-helper-clearfix ui-shadow ps-mainmenu--submenu" role="menu"><div tabindex="0" class="ui-helper-hidden-accessible"></div><ul class="ui-menu-list ui-helper-reset"><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:simpleSearch" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/search.jsf';PrimeFaces.ab({s:&quot;formMainMenu:simpleSearch&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Simple</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:n2pSearch" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/n2pSearch.jsf';PrimeFaces.ab({s:&quot;formMainMenu:n2pSearch&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">AI Assisted Search</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:advancedSearch" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/advancedSearch.jsf';PrimeFaces.ab({s:&quot;formMainMenu:advancedSearch&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Advanced Search</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:structuredSearch" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/structuredSearch.jsf';PrimeFaces.ab({s:&quot;formMainMenu:structuredSearch&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Field Combination</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:clir" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/clir/clir.jsf';PrimeFaces.ab({s:&quot;formMainMenu:clir&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Cross Lingual Expansion</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/chemc/chemc.jsf';PrimeFaces.ab({s:&quot;formMainMenu:j_idt105&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Chemical compounds (login required)</span></a></li></ul></div><script id="formMainMenu:j_idt104_s" type="text/javascript">$(function(){PrimeFaces.cw("PlainMenu","widget_formMainMenu_j_idt104",{id:"formMainMenu:j_idt104",overlay:true,my:"left top",at:"left bottom",trigger:"formMainMenu:triggerSearchMenu",triggerEvent:"click"});});</script>
+				</div>
+
+	
+				<div class="ps-mainmenu--item">
+		<button id="formMainMenu:triggerBrowseMenu" class="ps-plain-button " type="button">Browse
+			<span class="icon-wrapper small-arrow-down-icon"></span>
+		</button><div id="formMainMenu:j_idt115" class="ui-menu ui-menu-dynamic ui-widget ui-widget-content ui-corner-all ui-helper-clearfix ui-shadow ui-menu-toggleable ps-mainmenu--submenu" role="menu"><div tabindex="0" class="ui-helper-hidden-accessible"></div><ul class="ui-menu-list ui-helper-reset"><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:browseByWeek" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/resultWeeklyBrowse.jsf';PrimeFaces.ab({s:&quot;formMainMenu:browseByWeek&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Browse by Week (PCT)</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:pctBrowse" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/pctBrowse.jsf';PrimeFaces.ab({s:&quot;formMainMenu:pctBrowse&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Gazette Archive</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:sequenceListing" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/sequences.jsf';PrimeFaces.ab({s:&quot;formMainMenu:sequenceListing&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Sequence listing</span></a></li><li id="formMainMenu:j_idt116" class="ui-widget-header ui-corner-all"><h3><span class="ui-icon ui-icon-triangle-1-s"></span>National Phase Entries</h3></li><li class="ui-menuitem ui-widget ui-corner-all ui-submenu-child" role="menuitem"><a tabindex="-1" id="formMainMenu:pctNPE" class="ui-menuitem-link ui-corner-all" href="/search/static/npe/npe.zip;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"><span class="ui-menuitem-text"><table>
+<tbody>
+<tr>
+<td>National Phase Entries Full download </td>
+<td><label class="icon-wrapper http-download-icon ps-left-space"></label></td>
+<td>
+									<a href="ftp://ftp.wipo.int/patentscope/pdf/npe/npe.zip" class="icon-wrapper ftp-download-icon ps-left-space"></a></td>
+</tr>
+</tbody>
+</table>
+</span></a></li><li class="ui-menuitem ui-widget ui-corner-all ui-submenu-child" role="menuitem"><a tabindex="-1" id="formMainMenu:pctNPEinc" class="ui-menuitem-link ui-corner-all" href="/search/static/npe/npe-incremental.zip;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"><span class="ui-menuitem-text"><table>
+<tbody>
+<tr>
+<td>National Phase Entries Incremental download (last 7 days) </td>
+<td><label class="icon-wrapper http-download-icon ps-left-space"></label></td>
+<td>
+									<a href="ftp://ftp.wipo.int/patentscope/pdf/npe/npe-incremental.zip" class="icon-wrapper ftp-download-icon ps-left-space"></a></td>
+</tr>
+</tbody>
+</table>
+</span></a></li><li id="formMainMenu:j_idt125" class="ui-widget-header ui-corner-all"><h3><span class="ui-icon ui-icon-triangle-1-s"></span>Authority File </h3></li><li class="ui-menuitem ui-widget ui-corner-all ui-submenu-child" role="menuitem"><a tabindex="-1" id="formMainMenu:authorityFileST37" class="ui-menuitem-link ui-corner-all" href="/search/static/authority/WO_AF.zip;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC"><span class="ui-menuitem-text"><table>
+<tbody>
+<tr>
+<td>Authority File  Download Standard ST37</td>
+<td><label class="icon-wrapper http-download-icon ps-left-space"></label></td>
+<td>
+									<a href="ftp://ftp.wipo.int/patentscope/pdf/gazette/WO_AF.zip" class="icon-wrapper ftp-download-icon ps-left-space"></a></td>
+</tr>
+</tbody>
+</table>
+</span></a></li></ul></div><script id="formMainMenu:j_idt115_s" type="text/javascript">$(function(){PrimeFaces.cw("PlainMenu","widget_formMainMenu_j_idt115",{id:"formMainMenu:j_idt115",toggleable:true,overlay:true,my:"left top",at:"left bottom",trigger:"formMainMenu:triggerBrowseMenu",triggerEvent:"click"});});</script>
+		
+				</div><div id="formMainMenu:toolsMainMenu" class="ps-mainmenu--item js-multiDocumentDownloadEnabled">
+		<button id="formMainMenu:triggerToolsMenu" class="ps-plain-button " type="button">Tools
+			<span class="icon-wrapper small-arrow-down-icon"></span>
+		</button><div id="formMainMenu:j_idt139" class="ui-menu ui-menu-dynamic ui-widget ui-widget-content ui-corner-all ui-helper-clearfix ui-shadow ps-mainmenu--submenu" role="menu"><div tabindex="0" class="ui-helper-hidden-accessible"></div><ul class="ui-menu-list ui-helper-reset"><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="https://patentscope.wipo.int/translate/translate.jsf?interfaceLanguage=en" target="_blank"><span class="ui-menuitem-text">WIPO Translate</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="https://wipopearl.wipo.int/en/linguistic" target="_blank"><span class="ui-menuitem-text">WIPO Pearl</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:greenInventory" class="ui-menuitem-link ui-corner-all" href="https://www.wipo.int/classifications/ipc/green-inventory/home" target="_blank"><span class="ui-menuitem-text">IPC Green Inventory</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:aiIndexEn" class="ui-menuitem-link ui-corner-all" href="https://www.wipo.int/tech_trends/en/artificial_intelligence/patentscope.html" target="_blank"><span class="ui-menuitem-text">Artificial Intelligence Index</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:covid19" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/covid19.jsf';PrimeFaces.ab({s:&quot;formMainMenu:covid19&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Support COVID-19 efforts</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" id="formMainMenu:sdg" class="ui-menuitem-link ui-corner-all" href="#" onclick="document.location.href='/search/en/sdg.jsf';PrimeFaces.ab({s:&quot;formMainMenu:sdg&quot;,f:&quot;formMainMenu&quot;});return false;"><span class="ui-menuitem-text">Sustainable Development Goals (SDGs)</span></a></li><li class="ui-menuitem ui-widget ui-corner-all" role="menuitem"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="https://www.wipo.int/patent_register_portal" target="_blank"><span class="ui-menuitem-text">Portal to patent registers</span></a></li></ul></div><script id="formMainMenu:j_idt139_s" type="text/javascript">$(function(){PrimeFaces.cw("PlainMenu","widget_formMainMenu_j_idt139",{id:"formMainMenu:j_idt139",overlay:true,my:"left top",at:"left bottom",trigger:"formMainMenu:triggerToolsMenu",triggerEvent:"click"});});</script></div>
+	
+	
+				<div class="ps-mainmenu--item">
+	
+	<div class="ps-drawer-trigger b-pointer b-pointer--is-toggle" aria-controls="settings_drawer">
+						<span>Settings</span>
+	</div>
+				</div>
+				
+		    </div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form>
+	</div>
+		<div id="settings_drawer" class="ps-drawer b-drawer b-workbench-filter-advanced     wf-drawer-fix-position      settings-drawer">
+
+			<div class="b-drawer__step">
+				<h2 class="b-drawer__title">Settings</h2>
+					<div class="b-drawer__title-actions"><button id="j_idt158" name="j_idt158" class="b-button" onclick="PrimeFaces.ab({s:&quot;j_idt158&quot;,f:&quot;settingsForm&quot;,u:&quot;settingsForm&quot;});return false;" type="submit"><span class="ui-button-text ui-c">Reset</span></button><script id="j_idt158_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_j_idt158",{id:"j_idt158"});</script><button id="j_idt159" name="j_idt159" class="b-button b-button--is-type_primary js-close-pointer js-close-button" onclick="onDrawerClose(this);" type="button" aria-controls="settings_drawer"><span class="ui-button-text ui-c">Close</span></button><script id="j_idt159_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_j_idt159",{id:"j_idt159"});</script>
+					</div>
+			</div>
+
+			<div class="ps-drawer--content">
+<form id="settingsForm" name="settingsForm" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="settingsForm" value="settingsForm" />
+<div id="settingsForm:j_idt161" class="ui-tabmenu ui-widget ui-widget-content ui-corner-all ps-tabmenu ps-tabmenu--is-plain"><ul class="ui-tabmenu-nav ui-helper-reset ui-helper-clearfix ui-widget-header ui-corner-all" role="tablist"><li class="ui-tabmenuitem ui-state-default ui-state-active ui-corner-top" role="tab" aria-expanded="true" aria-selected="true"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="#" onclick="PrimeFaces.ab({s:&quot;settingsForm:j_idt162&quot;,u:&quot;settingsForm&quot;,f:&quot;settingsForm&quot;});return false;"><span class="ui-menuitem-text">Query</span></a></li><li class="ui-tabmenuitem ui-state-default ui-corner-top" role="tab" aria-expanded="false" aria-selected="false"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="#" onclick="PrimeFaces.ab({s:&quot;settingsForm:j_idt163&quot;,u:&quot;settingsForm&quot;,f:&quot;settingsForm&quot;});return false;"><span class="ui-menuitem-text">Office</span></a></li><li class="ui-tabmenuitem ui-state-default ui-corner-top" role="tab" aria-expanded="false" aria-selected="false"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="#" onclick="PrimeFaces.ab({s:&quot;settingsForm:j_idt164&quot;,u:&quot;settingsForm&quot;,f:&quot;settingsForm&quot;});return false;"><span class="ui-menuitem-text">Result</span></a></li><li class="ui-tabmenuitem ui-state-default ui-corner-top" role="tab" aria-expanded="false" aria-selected="false"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="#" onclick="PrimeFaces.ab({s:&quot;settingsForm:j_idt165&quot;,u:&quot;settingsForm&quot;,f:&quot;settingsForm&quot;});return false;"><span class="ui-menuitem-text">Download</span></a></li><li class="ui-tabmenuitem ui-state-default ui-corner-top" role="tab" aria-expanded="false" aria-selected="false"><a tabindex="-1" class="ui-menuitem-link ui-corner-all" href="#" onclick="PrimeFaces.ab({s:&quot;settingsForm:j_idt166&quot;,u:&quot;settingsForm&quot;,f:&quot;settingsForm&quot;});return false;"><span class="ui-menuitem-text">Interface</span></a></li></ul></div><script id="settingsForm:j_idt161_s" type="text/javascript">PrimeFaces.cw("TabMenu","widget_settingsForm_j_idt161",{id:"settingsForm:j_idt161"});</script><div id="settingsForm:querySection" class="ui-outputpanel ui-widget">
+	<div id="settingsForm:j_idt168" class="b-edit-panel">
+		<div class="b-edit-panel__content">
+
+	<div id="settingsForm:j_idt169" class="b-edit-panel__section-group">
+		<div class="b-edit-panel__section b-view-panel__section--slots_two">
+    
+    <div id="settingsForm:j_idt170" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:queryLanguage">
+		<div class="b-input b-input-dropdown b-input--has-floatlabel b-input--is-select                         ">
+	
+			<div class="b-input__table">
+				<div class="b-input__table-td b-input__table-td__dropdown">
+					<label class="b-input__label b-input__label"><label>Query Language</label>
+					</label><select id="settingsForm:queryLanguage:input" name="settingsForm:queryLanguage:input" class="b-input__input b-input__dropdown-input" size="1" onselect="" tabindex="" onchange="PrimeFaces.ab({s:this,e:&quot;change&quot;,p:&quot;settingsForm:queryLanguage:input&quot;,u:&quot;@(.js-searchTextLanguage-option)&quot;});">	<option value="ar">Arabic</option>
+	<option value="bg">Bulgarian</option>
+	<option value="zh">Chinese</option>
+	<option value="hr">Croatian</option>
+	<option value="cs">Czech</option>
+	<option value="da">Danish</option>
+	<option value="nl">Dutch</option>
+	<option value="en">English</option>
+	<option value="et">Estonian</option>
+	<option value="fi">Finnish</option>
+	<option value="fr">French</option>
+	<option value="ge">Georgian</option>
+	<option value="de">German</option>
+	<option value="el">Greek</option>
+	<option value="he">Hebrew</option>
+	<option value="hu">Hungarian</option>
+	<option value="id">Indonesian</option>
+	<option value="it">Italian</option>
+	<option value="ja">Japanese</option>
+	<option value="kk">Kazakh</option>
+	<option value="kh">Khmer</option>
+	<option value="ko">Korean</option>
+	<option value="lo">Lao</option>
+	<option value="lv">Latvian</option>
+	<option value="lt">Lithuanian </option>
+	<option value="ms">Malay</option>
+	<option value="no">Norvegian</option>
+	<option value="pl">Polish</option>
+	<option value="pt">Portuguese</option>
+	<option value="ro">Romanian</option>
+	<option value="ru">Russian</option>
+	<option value="sr">Serbian</option>
+	<option value="sk">Slovak</option>
+	<option value="es">Spanish</option>
+	<option value="sv">Swedish</option>
+	<option value="th">Thai</option>
+	<option value="tr">Turkish</option>
+	<option value="uk">Ukrainian</option>
+	<option value="vn">Vietnamese</option>
+	<option value="GUI" selected="selected">Default</option>
+</select>
+	
+				</div>
+			</div><div id="settingsForm:queryLanguage:error"></div><div id="settingsForm:queryLanguage:info"></div>
+		</div>
+	</div>
+	</div>
+			
+		</div>
+	</div>
+
+	<div id="settingsForm:j_idt233" class="b-edit-panel__section-group">
+		<div class="b-edit-panel__section b-view-panel__section--slots_three">
+    
+    <div id="settingsForm:j_idt234" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:stemmingOption">
+		
+		<div class="b-input b-input-checkbox                    ">
+			<div class="b-input__checkbox-input">
+				<fieldset class="b-input__checkbox-group">
+      				<div class="b-input__table">
+						<label class="b-input__checkbox-item b-input__table-tr"><input id="settingsForm:stemmingOption:input" type="checkbox" name="settingsForm:stemmingOption:input" checked="checked" tabindex="" onclick="PrimeFaces.ab({s:this,e:&quot;click&quot;,p:&quot;settingsForm:stemmingOption:input&quot;,u:&quot;@(.js-stemming-option)&quot;});" />
+							<span class="b-input__checkbox-item-text b-input__table-td b-input__checkbox-input-label">Stemming
+							</span>
+						</label>
+					</div>
+				</fieldset>
+			</div><div id="settingsForm:stemmingOption:error"></div><div id="settingsForm:stemmingOption:info"></div>
+	</div>
+	</div>
+	</div>
+    
+    <div id="settingsForm:j_idt255" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:singleFamilyMemberOption">
+		
+		<div class="b-input b-input-checkbox                    ">
+			<div class="b-input__checkbox-input">
+				<fieldset class="b-input__checkbox-group">
+      				<div class="b-input__table">
+						<label class="b-input__checkbox-item b-input__table-tr"><input id="settingsForm:singleFamilyMemberOption:input" type="checkbox" name="settingsForm:singleFamilyMemberOption:input" tabindex="" onclick="PrimeFaces.ab({s:this,e:&quot;click&quot;,p:&quot;settingsForm:singleFamilyMemberOption:input&quot;,u:&quot;@(.js-singleFamilyMember-option)&quot;});" />
+							<span class="b-input__checkbox-item-text b-input__table-td b-input__checkbox-input-label">Single Family Member
+							</span>
+						</label>
+					</div>
+				</fieldset>
+			</div><div id="settingsForm:singleFamilyMemberOption:error"></div><div id="settingsForm:singleFamilyMemberOption:info"></div>
+	</div>
+	</div>
+	</div>
+    
+    <div id="settingsForm:j_idt275" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:includeNplOption">
+		
+		<div class="b-input b-input-checkbox                    ">
+			<div class="b-input__checkbox-input">
+				<fieldset class="b-input__checkbox-group">
+      				<div class="b-input__table">
+						<label class="b-input__checkbox-item b-input__table-tr"><input id="settingsForm:includeNplOption:input" type="checkbox" name="settingsForm:includeNplOption:input" tabindex="" onclick="PrimeFaces.ab({s:this,e:&quot;click&quot;,p:&quot;settingsForm:includeNplOption:input&quot;,u:&quot;@(.js-includeNPL-option)&quot;});" />
+							<span class="b-input__checkbox-item-text b-input__table-td b-input__checkbox-input-label">Include NPL
+							</span>
+						</label>
+					</div>
+				</fieldset>
+			</div><div id="settingsForm:includeNplOption:error"></div><div id="settingsForm:includeNplOption:info"></div>
+	</div>
+	</div>
+	</div>
+			
+		</div>
+	</div>
+
+	<div id="settingsForm:j_idt312" class="b-edit-panel__section-group">
+		<div class="b-edit-panel__section b-view-panel__section--slots_three">
+    
+    <div id="settingsForm:j_idt313" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:sortOption">
+		<div class="b-input b-input-dropdown b-input--has-floatlabel b-input--is-select                         ">
+	
+			<div class="b-input__table">
+				<div class="b-input__table-td b-input__table-td__dropdown">
+					<label class="b-input__label b-input__label">Sort by:
+					</label><select id="settingsForm:sortOption:input" name="settingsForm:sortOption:input" class="b-input__input b-input__dropdown-input" size="1" onselect="" tabindex="" onchange="mojarra.ab(this,event,'change',0,0)">	<option value="-score" selected="selected">Relevance</option>
+	<option value="-DP">Pub Date Desc</option>
+	<option value="+DP">Pub Date Asc</option>
+	<option value="-AD">App Date Desc</option>
+	<option value="+AD">App Date Asc</option>
+</select>
+	
+				</div>
+			</div><div id="settingsForm:sortOption:error"></div><div id="settingsForm:sortOption:info"></div>
+		</div>
+	</div>
+	</div>
+    
+    <div id="settingsForm:j_idt335" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:lengthOption">
+		<div class="b-input b-input-dropdown b-input--has-floatlabel b-input--is-select                         ">
+	
+			<div class="b-input__table">
+				<div class="b-input__table-td b-input__table-td__dropdown">
+					<label class="b-input__label b-input__label"><label>List Length</label>
+					</label><select id="settingsForm:lengthOption:input" name="settingsForm:lengthOption:input" class="b-input__input b-input__dropdown-input" size="1" onselect="" tabindex="" onchange="mojarra.ab(this,event,'change',0,0)">	<option value="10" selected="selected">10</option>
+	<option value="50">50</option>
+	<option value="100">100</option>
+	<option value="200">200</option>
+</select>
+	
+				</div>
+			</div><div id="settingsForm:lengthOption:error"></div><div id="settingsForm:lengthOption:info"></div>
+		</div>
+	</div>
+	</div>
+    
+    <div id="settingsForm:j_idt360" class="b-view-panel__slot w-slot">
+	<div id="settingsForm:j_idt361">
+		<div class="b-input b-input-dropdown b-input--has-floatlabel b-input--is-select                         ">
+	
+			<div class="b-input__table">
+				<div class="b-input__table-td b-input__table-td__dropdown">
+					<label class="b-input__label b-input__label">Result List View
+					</label><select id="settingsForm:j_idt361:input" name="settingsForm:j_idt361:input" class="b-input__input b-input__dropdown-input" size="1" onselect="" tabindex="" onchange="mojarra.ab(this,event,'change',0,0)">	<option value="SIMPLE_VIEW">Simple</option>
+	<option value="DOUBLE_VIEW">Double</option>
+	<option value="ALL_VIEW" selected="selected">All</option>
+	<option value="ALL_VIEW_IMAGE">All+Image</option>
+	<option value="IMAGE_ONLY">Image</option>
+	<option value="MULTI_LANGS">Multi-columns</option>
+</select>
+	
+				</div>
+			</div><div id="settingsForm:j_idt361:error"></div><div id="settingsForm:j_idt361:info"></div>
+		</div>
+	</div>
+	</div>
+			
+		</div>
+	</div>
+		</div>
+	</div></div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:1" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form>
+			</div>
+		</div>
+		<div id="feedback_drawer" class="ps-drawer b-drawer b-workbench-filter-advanced     wf-drawer-fix-position      feedback-drawer">
+
+			<div class="b-drawer__step">
+				<h2 class="b-drawer__title">Feedback</h2>
+					<div class="b-drawer__title-actions"><button id="j_idt970" name="j_idt970" class="b-button js-close-pointer js-close-button" onclick="PrimeFaces.ab({s:&quot;j_idt970&quot;,p:&quot;j_idt970&quot;,u:&quot;feedbackForm&quot;});return false;" type="submit" aria-controls="feedback_drawer"><span class="ui-button-text ui-c">Close</span></button><script id="j_idt970_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_j_idt970",{id:"j_idt970"});</script>
+					</div>
+			</div>
+
+			<div class="ps-drawer--content">
+<form id="feedbackForm" name="feedbackForm" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="feedbackForm" value="feedbackForm" />
+<span id="feedbackForm:feedbackPanel">
+			<div class="feedback-message"><p>Please let us know your thoughts on PATENTSCOPE or tell us what you feel is missing or how we could improve it.</p>
+			</div>
+	<div id="feedbackForm:j_idt974" class="b-edit-panel">
+		<div class="b-edit-panel__content">
+
+	<div id="feedbackForm:j_idt975" class="b-edit-panel__section-group">
+		<div class="b-edit-panel__section ">
+    
+    <div id="feedbackForm:j_idt976" class="b-view-panel__slot w-slot">
+	<div id="feedbackForm:feedback">
+		<div class="b-input b-input-text-area b-input--has-floatlabel      b-input--is-required                      ">
+	
+			<div class="b-input__table">
+				<div class="b-input__table-td">
+	
+					<label class="b-input__label"><span class="ie-bg-label">Your feedback</span></label><textarea id="feedbackForm:feedback:input" name="feedbackForm:feedback:input" cols="20" rows="3" tabindex="" maxlength="2147483647" style="overflow-y: auto; " aria-required="true" class="ui-inputfield ui-inputtextarea ui-widget ui-state-default ui-corner-all b-input__text-area-input  ui-inputtextarea-resizable"></textarea><script id="feedbackForm:feedback:input_s" type="text/javascript">$(function(){PrimeFaces.cw("InputTextarea","widget_feedbackForm_feedback_input",{id:"feedbackForm:feedback:input",autoResize:true,counter:"feedbackForm:feedback:display",counterTemplate:"{0} characters remaining."});});</script>
+	
+				</div>
+			</div><div id="feedbackForm:feedback:error"></div><div id="feedbackForm:feedback:info"></div>
+		</div>
+	</div>
+	<div id="feedbackForm:contactEmail">
+		<div class="b-input b-input-text b-input--has-floatlabel       b-input--is-required                   ">
+			<div class="b-input__table" style="width: 100%">
+				<div class="b-input__table-td">
+					<label class="b-input__label">Contact email
+					</label><input id="feedbackForm:contactEmail:input" type="text" name="feedbackForm:contactEmail:input" autocomplete="off" class="b-input__input b-input__text-input                       " onkeydown="" onkeyup="" style="" tabindex="" title="" />
+				</div><div id="feedbackForm:contactEmail:buttons" class="b-input__button-wrapper"><button id="feedbackForm:contactEmail:j_idt1001" name="feedbackForm:contactEmail:j_idt1001" class="b-button b-button--is-type_primary" onclick="PrimeFaces.ab({s:&quot;feedbackForm:contactEmail:j_idt1001&quot;,p:&quot;feedbackForm&quot;,u:&quot;feedbackForm&quot;,onco:function(xhr,status,args){if (args &amp;&amp; args.closeDrawer) { PSComponents.closeDrawer('feedback_drawer'); };}});return false;" type="submit"><span class="ui-button-text ui-c">Send</span></button><script id="feedbackForm:contactEmail:j_idt1001_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_feedbackForm_contactEmail_j_idt1001",{id:"feedbackForm:contactEmail:j_idt1001"});</script></div>
+	
+		     </div><div id="feedbackForm:contactEmail:error"></div><div id="feedbackForm:contactEmail:info"></div>
+	    </div>
+    </div>
+	</div>
+			
+		</div>
+	</div>
+		</div>
+	</div><span id="feedbackForm:j_idt1054"></span><script type="text/javascript">$(function(){PrimeFaces.focus('feedbackForm:feedback:input');});</script></span><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:2" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form>
+			</div>
+		</div>
+		<div id="goto_drawer" class="ps-drawer b-drawer b-workbench-filter-advanced     wf-drawer-fix-position      goto-drawer">
+
+			<div class="b-drawer__step">
+				<h2 class="b-drawer__title">Goto Application</h2>
+			</div>
+
+			<div class="ps-drawer--content">
+<form id="gotoForm" name="gotoForm" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="gotoForm" value="gotoForm" />
+
+	<div id="gotoForm:j_idt1083" class="b-edit-panel">
+		<div class="b-edit-panel__content">
+
+	<div id="gotoForm:j_idt1084" class="b-edit-panel__section-group">
+		<div class="b-edit-panel__section ">
+    
+    <div id="gotoForm:j_idt1085" class="b-view-panel__slot w-slot">
+	<div id="gotoForm:gotoApplicationNumber">
+		<div class="b-input b-input-text b-input--has-floatlabel       b-input--is-required                   ">
+			<div class="b-input__table" style="width: 100%">
+				<div class="b-input__table-td">
+					<label class="b-input__label">Application Id/Number
+					</label><input id="gotoForm:gotoApplicationNumber:input" type="text" name="gotoForm:gotoApplicationNumber:input" autocomplete="off" class="b-input__input b-input__text-input                       " onkeydown="if (event.keyCode == 13) {$('.js-goto-button').click(); return false;}" onkeyup="" style="" tabindex="" title="" />
+				</div><div id="gotoForm:gotoApplicationNumber:buttons" class="b-input__button-wrapper"><button id="gotoForm:gotoApplicationNumber:j_idt1087" name="gotoForm:gotoApplicationNumber:j_idt1087" class="b-button-medium primary js-goto-button" onclick="PrimeFaces.ab({s:&quot;gotoForm:gotoApplicationNumber:j_idt1087&quot;,u:&quot;gotoForm&quot;});return false;" type="submit"><span class="ui-button-icon-left ui-icon ui-c b-icon b-icon--search"></span><span class="ui-button-text ui-c"></span></button><script id="gotoForm:gotoApplicationNumber:j_idt1087_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_gotoForm_gotoApplicationNumber_j_idt1087",{id:"gotoForm:gotoApplicationNumber:j_idt1087"});</script></div>
+	
+		     </div><div id="gotoForm:gotoApplicationNumber:error"></div><div id="gotoForm:gotoApplicationNumber:info"></div>
+	    </div>
+    </div>
+	</div>
+			
+		</div>
+	</div>
+		</div>
+	</div><span id="gotoForm:j_idt1140"></span><script type="text/javascript">$(function(){PrimeFaces.focus('gotoForm:gotoApplicationNumber');});</script><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:3" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form>
+			</div>
+		</div>
+		
+		
+		<div class="b-navigation-floater-bottom">
+			<a class="fa fa-fw fa-arrow-up" style="text-decoration:none; float: right; color: #707070; font-size: 26px; margin: 20px;" onclick="wscrollToTop();"></a>
+		</div>
+		
+	</div>
+ 
+<div class="b-page-header">
+<form id="headerForm" name="headerForm" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="headerForm" value="headerForm" />
+<div id="headerForm:headerFormContent" class="ui-outputpanel ui-widget">
+		
+	  <h1 class="b-page-header__title js-toggle-portfolio">PATENTSCOPE Simple Search   <span class="b-page-header__title-details"></span>
+	  </h1>
+	  
+	  <div class="b-page-header__actions">
+	    <div class="b-page-header__status-text"></div>
+	          
+	          
+	      </div></div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:4" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form>
+</div>
+
+
+	
+	
+	
+	<div id="popups"><div id="j_idt1164" class="ui-overlaypanel ui-widget ui-widget-content ui-overlay-hidden ui-corner-all ui-shadow ps-modal ps-modal--arrow-right ps-query-example-modal"><div class="ui-overlaypanel-content">
+<form id="queryExamplesForm" name="queryExamplesForm" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="queryExamplesForm" value="queryExamplesForm" />
+
+		<div class="ps-query-example-list">
+				<div class="ps-query-example-list--header">
+						<div class="ps-query-example-list--title">[FP] Front Page
+						</div>
+							<div class="ps-query-example-list--description">The entered value is searched against the Title, Abstract, Numbers and Names</div>
+				</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:0:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:0:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:0:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">"electric car"~50</span></a>
+		</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:1:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:1:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:1:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">Smith or Klein</span></a>
+		</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:2:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:2:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:2:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">WO2010000001</span></a>
+		</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:3:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:3:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:3:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">EP2012001709</span></a>
+		</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:4:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:4:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:4:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">"sol* panel"~5</span></a>
+		</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:5:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:5:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:5:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">elect?icit?</span></a>
+		</div>
+		<div class="ps-query-example"><a id="queryExamplesForm:sampleFPSet:6:j_idt1173:commandLink" href="#" class="ui-commandlink ui-widget ps-query-example--link ps-link--has-icon " onclick="PrimeFaces.ab({s:&quot;queryExamplesForm:sampleFPSet:6:j_idt1173:commandLink&quot;,p:&quot;queryExamplesForm:sampleFPSet:6:j_idt1173:commandLink&quot;,u:&quot;simpleSearchForm:fpSearch:input&quot;,onco:function(xhr,status,args){PF('w_queryExamples').hide();;}});return false;">
+						<span class="ps-query-example--icon icon-wrapper external-link-icon"></span><span class="ps-query-example--text query-text">electric^10 and car^3</span></a>
+		</div>
+		</div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:5" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form></div></div><script id="j_idt1164_s" type="text/javascript">$(function(){PrimeFaces.cw("OverlayPanel","w_queryExamples",{id:"j_idt1164",showEffect:"fade",hideEffect:"fade",my:"right center",at:"left center"});});</script>
+	</div>
+	
+	
+	
+	
+	<div class="c-left-watermark">
+	</div>
+		
+		<div class="b-step b-pointer-scope">
+	 
+			 <div class="b-step__content">
+				 	<div class="b-step__info">
+				
+				<div class="info-container">Using PATENTSCOPE you can search 131.2 million patent documents including 5.5 million published international patent applications (PCT). <a href="/search/en/help/data_coverage.jsf">Detailed coverage information</a>
+				</div>
+
+				
+				<div class="info-container">PCT publication 50/2026 (December 10, 2026) is now available <a href="resultWeeklyBrowse.jsf">here</a>. The next PCT publication 51/2026 is scheduled for Thursday, December 17, 2026.
+					<span></span><a href="/search/en/gazettePubMore.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" class="info-link">More</a>	
+				</div>
+				
+				<div class="info-container">Check out the <a href="https://www.wipo.int/patentscope/en/news/" target="_blank" class="info-link">latest PATENTSCOPE news and features</a>	
+				</div>
+				
+				<div class="info-container"><span style="display:flex;align-items:center">PATENTSCOPE Live Chat : every Monday from 13:00 to 17:00 (CET)</span>
+				</div>
+		    		</div>
+		    	
+		    	<div class="b-step__content-top">
+<form id="simpleSearchForm" name="simpleSearchForm" method="post" action="/search/en/search.jsf;jsessionid=ACCC9696047BFB21B08A1005B9EDE009.wapp2nC" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="simpleSearchForm" value="simpleSearchForm" />
+
+		<div id="simpleSearchForm:j_idt1294" class="ps-editpanel search-editpanel">
+			
+			<div class="ps-editpanel--section">
+						<div class="ps-editpanel--section--first-slot">
+	<div id="simpleSearchForm:field">
+		<div class="b-input b-input-dropdown b-input--has-floatlabel b-input--is-select                         ">
+	
+			<div class="b-input__table">
+				<div class="b-input__table-td b-input__table-td__dropdown">
+					<label class="b-input__label b-input__label">Field
+					</label><select id="simpleSearchForm:field:input" name="simpleSearchForm:field:input" class="b-input__input b-input__dropdown-input" size="1" onselect="" tabindex="" onchange="mojarra.ab(this,event,'change',0,'queryExamplesForm')">	<option value="FP" selected="selected">Front Page</option>
+	<option value="EN_ALL">Any Field</option>
+	<option value="EN_ALLTXT">Full Text</option>
+	<option value="EN_CL">Claims</option>
+	<option value="ALLNUM">All Numbers and IDs</option>
+	<option value="CLASSIF">All Classifications</option>
+	<option value="ALLNAMES">All Names</option>
+	<option value="DP">Publication Date</option>
+</select>
+	
+				</div>
+			</div><div id="simpleSearchForm:field:error"></div><div id="simpleSearchForm:field:info"></div>
+		</div>
+	</div>
+						</div>
+						
+						<div class="ps-editpanel--section--second-slot">
+	<div id="simpleSearchForm:fpSearch">
+		<div class="b-input b-input-text b-input--has-floatlabel                          ">
+			<div class="b-input__table" style="width: 100%">
+				<div class="b-input__table-td">
+					<label class="b-input__label">Search terms...
+					</label><input id="simpleSearchForm:fpSearch:input" type="text" name="simpleSearchForm:fpSearch:input" autocomplete="off" class="b-input__input b-input__text-input                       js-simple-search-input query-text" onkeydown="if (event.keyCode == 13) {$('.js-default-button').click(); return false;}" onkeyup="" style="" tabindex="" title="" />
+				</div><div id="simpleSearchForm:fpSearch:buttons" class="b-input__button-wrapper"><button id="simpleSearchForm:fpSearch:j_idt1324" name="simpleSearchForm:fpSearch:j_idt1324" class="b-button-medium primary js-default-button" onclick="PrimeFaces.onPost();" type="submit"><span class="ui-button-icon-left ui-icon ui-c b-icon b-icon--search"></span><span class="ui-button-text ui-c"></span></button><script id="simpleSearchForm:fpSearch:j_idt1324_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_simpleSearchForm_fpSearch_j_idt1324",{id:"simpleSearchForm:fpSearch:j_idt1324"});</script></div>
+	
+		     </div><div id="simpleSearchForm:fpSearch:error"></div><div id="simpleSearchForm:fpSearch:info"></div>
+	    </div>
+    </div>
+						</div>
+			</div>
+				<div class="ps-editpanel--footer">
+		<div id="simpleSearchForm:j_idt1347" class="ps-commands-bar input--info--controls">
+		<div class="ps-commands-bar--item"><a id="simpleSearchForm:queryExamples" href="#" onclick="jsf.util.chain(this,event,'PF(\'w_queryExamples\').show(\'simpleSearchForm:queryExamples\'); return false;','mojarra.jsfcljs(document.getElementById(\'simpleSearchForm\'),{\'simpleSearchForm:queryExamples\':\'simpleSearchForm:queryExamples\'},\'\')');return false">Query Examples</a>
+		</div>
+		<div class="ps-commands-bar--item"><button id="simpleSearchForm:gotoN2p" name="simpleSearchForm:gotoN2p" class="b-button" onclick="PrimeFaces.onPost();" style="margin: 0;color: #52a7c0;" type="submit"><span class="ui-button-text ui-c">AI Assisted Search</span></button><script id="simpleSearchForm:gotoN2p_s" type="text/javascript">PrimeFaces.cw("CommandButton","widget_simpleSearchForm_gotoN2p",{id:"simpleSearchForm:gotoN2p"});</script>
+		</div>
+		</div>
+				</div>
+		</div><span id="simpleSearchForm:j_idt1368"></span><script type="text/javascript">$(function(){PrimeFaces.focus('simpleSearchForm:fpSearch');});</script><script type="text/javascript">$(function() {$(document).bind('keydown', 'return', function(){$('.js-default-button').click();;return false;});});</script><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:6" value="3046284614728790287:-5941277397856851555" autocomplete="off" />
+</form>
+		    	</div>
+		    	
+		    	<div class="b-step__content-bottom">
+		    	</div>
+			 	
+			 </div>
+</div>
+	
+	
+	
+	
+	<div class="c-footer"> # - 
+	</div>
+</div><script type="text/javascript" id="j_idt27">
+		if(typeof(load_w_scripts) != 'undefined') load_w_scripts();
+	</script><script type="text/javascript" id="init_w_ps_components">
+			load_w_ps_cc_scripts();
+		</script><script type="text/javascript">OmniFaces.DeferredScript.add('/search/javax.faces.resource/js/components.js.jsf?ln=ps-cc');</script></body>
+</html>

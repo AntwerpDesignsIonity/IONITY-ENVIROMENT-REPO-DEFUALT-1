@@ -1,0 +1,20 @@
+{
+  "sourceId": "popia-govza",
+  "requestedUrl": "https://www.gov.za/documents/protection-personal-information-act",
+  "finalUrl": "https://www.gov.za/documents/protection-personal-information-act",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-16T16:18:37Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "fa4db4ea05e826d352f1a0eb78da0ac1ffa25a17d42bcf623283381745dca4a2",
+  "bytesStored": 42348,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "unchanged"
+  ],
+  "error": null,
+  "pageTitle": "Protection of Personal Information Act 4 of 2013 | South African Government",
+  "bodyFile": "popia-govza.body.html",
+  "extractFile": "popia-govza.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

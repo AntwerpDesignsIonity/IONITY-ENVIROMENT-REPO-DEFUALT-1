@@ -1,0 +1,20 @@
+{
+  "sourceId": "eu-ai-act-eli",
+  "requestedUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+  "finalUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+  "httpStatus": 202,
+  "fetchedAt": "2026-12-16T16:17:49Z",
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "c95f3504d5107da6cf24671707ec9d91ceed14dfea83494ae8d8ea68db11274d",
+  "bytesStored": 2035,
+  "truncated": false,
+  "robots": "ok",
+  "flags": [
+    "blocked"
+  ],
+  "error": null,
+  "pageTitle": null,
+  "bodyFile": "eu-ai-act-eli.body.html",
+  "extractFile": "eu-ai-act-eli.extract.txt",
+  "userAgent": "IonitySallyComplianceSync/1.0 (+https://ionity.co.za/compliance-global)"
+}

@@ -1,0 +1,70 @@
+WIPO - Search International and National Patent Collections
+Processing
+Please wait...
+Feedback
+Search
+Simple
+AI Assisted Search
+Advanced Search
+Field Combination
+Cross Lingual Expansion
+Chemical compounds (login required)
+Browse
+Browse by Week (PCT)
+Gazette Archive
+Sequence listing
+National Phase Entries
+National Phase Entries Full download
+National Phase Entries Incremental download (last 7 days)
+Authority File
+Authority File Download Standard ST37
+Tools
+WIPO Translate
+WIPO Pearl
+IPC Green Inventory
+Artificial Intelligence Index
+Support COVID-19 efforts
+Sustainable Development Goals (SDGs)
+Portal to patent registers
+Settings
+Settings
+Reset Close
+Query
+Office
+Result
+Download
+Interface
+Query Language Arabic Bulgarian Chinese Croatian Czech Danish Dutch English Estonian Finnish French Georgian German Greek Hebrew Hungarian Indonesian Italian Japanese Kazakh Khmer Korean Lao Latvian Lithuanian Malay Norvegian Polish Portuguese Romanian Russian Serbian Slovak Spanish Swedish Thai Turkish Ukrainian Vietnamese Default
+Stemming
+Single Family Member
+Include NPL
+Sort by: Relevance Pub Date Desc Pub Date Asc App Date Desc App Date Asc
+List Length 10 50 100 200
+Result List View Simple Double All All+Image Image Multi-columns
+Feedback
+Close
+Please let us know your thoughts on PATENTSCOPE or tell us what you feel is missing or how we could improve it.
+Your feedback
+Contact email
+Send
+Goto Application
+Application Id/Number
+PATENTSCOPE Simple Search
+[FP] Front Page
+The entered value is searched against the Title, Abstract, Numbers and Names
+"electric car"~50
+Smith or Klein
+WO2010000001
+EP2012001709
+"sol* panel"~5
+elect?icit?
+electric^10 and car^3
+Using PATENTSCOPE you can search 131.2 million patent documents including 5.5 million published international patent applications (PCT). Detailed coverage information
+PCT publication 50/2026 (December 10, 2026) is now available here . The next PCT publication 51/2026 is scheduled for Thursday, December 17, 2026. More
+Check out the latest PATENTSCOPE news and features
+PATENTSCOPE Live Chat : every Monday from 13:00 to 17:00 (CET)
+Field Front Page Any Field Full Text Claims All Numbers and IDs All Classifications All Names Publication Date
+Search terms...
+Query Examples
+AI Assisted Search
+# -
