@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deck — Ionity Global</title>
+<meta name="description" content="Download the Ionity short deck, founder profile, and global portfolio. Ionity Global (Pty) Ltd.">
+<link rel="canonical" href="https://ionity.co.za/deck/">
+<meta name="theme-color" content="#030718">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Ionity deck">
+<meta property="og:description" content="Short deck, founder profile, and global portfolio.">
+<meta property="og:url" content="https://ionity.co.za/deck/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/img/favicon.ico?v=192">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cyan:#00c6ff;--blue:#3a9eff;--ink:#030718}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{
+  color:#fff;
+  font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:radial-gradient(110% 80% at 50% 28%,#0c1f78 0%,#07124a 38%,#040a26 70%,var(--ink) 100%);
+  -webkit-font-smoothing:antialiased;
+}
+#sky{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+.vig{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(75% 65% at 50% 40%,transparent 50%,rgba(2,4,16,.72) 100%)}
+.top{
+  position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:18px 22px 0;
+}
+.top a{color:#dcebff;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:auto;filter:drop-shadow(0 0 12px rgba(0,198,255,.45))}
+.brand strong{
+  font-weight:700;letter-spacing:.28em;font-size:14px;color:var(--cyan);
+  text-shadow:0 0 18px rgba(0,198,255,.85);
+}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.crumbs a{border-bottom:1px solid transparent}
+.crumbs a:hover,.crumbs a:focus-visible{color:#fff;border-color:var(--cyan);outline:none}
+main{position:relative;z-index:2;padding:28px 22px 64px;max-width:1100px;margin:0 auto}
+.hero{text-align:center;padding:18px 0 8px}
+.kicker{letter-spacing:.42em;text-transform:uppercase;color:#9fd8ff;font-size:12px;font-weight:500;margin:0 0 10px}
+h1{
+  margin:0;font-weight:700;font-size:clamp(40px,7vw,84px);letter-spacing:.18em;line-height:.95;
+  color:var(--cyan);text-shadow:0 0 24px rgba(0,198,255,.75),0 0 60px rgba(10,60,255,.45);
+}
+.tag{margin:14px 0 0;font-weight:300;letter-spacing:.08em;color:#dcebff;font-size:clamp(16px,2.2vw,20px)}
+.tag i{font-style:normal;color:var(--blue);text-shadow:0 0 16px rgba(58,158,255,.9)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.card{
+  position:relative;border-radius:18px;padding:2px;
+  background:conic-gradient(from 120deg,#0a3cff,#00c6ff 18%,#eaf6ff 24%,#00c6ff 32%,#0a3cff 55%,#06208f 78%,#00c6ff);
+  box-shadow:0 22px 70px -18px rgba(0,60,255,.85),0 0 40px rgba(0,150,255,.28);
+}
+.face{
+  height:100%;border-radius:16px;background:#06103c;padding:26px 22px 22px;
+  display:flex;flex-direction:column;gap:12px;min-height:280px;
+}
+.num{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em;color:#9fd8ff;font-size:12px;margin:0}
+h2{margin:0;font-size:26px;letter-spacing:.04em}
+.face p{margin:0;font-weight:300;color:#d7e7ff;line-height:1.55;flex:1}
+.meta{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8fb9ee}
+.cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  margin-top:8px;padding:16px 18px;border-radius:999px;color:#fff;text-decoration:none;
+  font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;
+  background:linear-gradient(135deg,#0a3cff 0%,#1f8fff 55%,#00c6ff 100%);
+  box-shadow:0 0 0 1px rgba(170,225,255,.6) inset,0 10px 36px -8px rgba(0,140,255,.95);
+}
+.cta:hover,.cta:focus-visible{transform:translateY(-2px);outline:3px solid #fff;outline-offset:3px}
+.cta svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+footer{position:relative;z-index:2;text-align:center;color:#7f9bc9;font-size:12px;font-weight:300;padding:0 18px 28px;letter-spacing:.04em}
+footer b{display:block;color:#fff;letter-spacing:.22em;text-transform:uppercase;font-size:12px;margin-bottom:6px}
+@media (max-width:860px){.grid{grid-template-columns:1fr}.top{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){#sky{display:none}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="vig" aria-hidden="true"></div>
+<header class="top">
+  <a class="brand" href="https://ionity.co.za/">
+    <img src="/assets/img/wordmark.png" alt="Ionity" width="87" height="58">
+    <strong>IONITY</strong>
+  </a>
+  <nav class="crumbs" aria-label="Site">
+    <a href="/compliance-global/">Standards Globally</a>
+    <a href="/gdpr/">GDPR</a>
+    <a href="/popia/">POPIA</a>
+    <a href="/wipo/">WIPO</a>
+    <a href="https://ionity.co.za/">Home</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <p class="kicker">Ionity Global</p>
+    <h1>IONITY</h1>
+    <p class="tag">Building Tomorrow, <i>Today</i></p>
+  </section>
+  <section class="grid" aria-label="Downloads">
+    <article class="card">
+      <div class="face">
+        <p class="num">01 · PDF</p>
+        <h2>Short deck</h2>
+        <p>The short Ionity desk deck for a first look at the company.</p>
+        <p class="meta">40 MB · PDF</p>
+        <a class="cta" href="files/ionity-short-deck.pdf" download="Ionity-short-deck.pdf" type="application/pdf">Download <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="face">
+        <p class="num">02 · PDF</p>
+        <h2>Founder profile</h2>
+        <p>Profile of Johan Wilhelm van Antwerp, founder of Ionity.</p>
+        <p class="meta">6.7 MB · PDF</p>
+        <a class="cta" href="files/founder-johan-wilhelm-van-antwerp.pdf" download="Founder-Johan-Wilhelm-van-Antwerp.pdf" type="application/pdf">Download <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="face">
+        <p class="num">03 · PDF</p>
+        <h2>Global portfolio</h2>
+        <p>Ionity Global portfolio, revision V7 REV 2.</p>
+        <p class="meta">3.3 MB · PDF</p>
+        <a class="cta" href="files/ionity-global-portfolio.pdf" download="Ionity-Global-Portfolio-V7-REV-2.pdf" type="application/pdf">Download <svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <b>Building Tomorrow, Today</b>
+  © 2018–2026 Antwerp Designs | Ionity (Pty) Ltd
+</footer>
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(reduce) return;
+const sky=document.getElementById('sky'),sx=sky.getContext('2d');
+let W,H,D=Math.min(devicePixelRatio||1,2),f=0;
+const R=(a,b)=>a+Math.random()*(b-a);
+const spr=document.createElement('canvas');spr.width=spr.height=64;
+{const g=spr.getContext('2d'),gr=g.createRadialGradient(32,32,0,32,32,32);
+ gr.addColorStop(0,'rgba(235,248,255,1)');gr.addColorStop(.18,'rgba(110,200,255,.9)');
+ gr.addColorStop(.5,'rgba(30,120,255,.28)');gr.addColorStop(1,'rgba(0,60,255,0)');
+ g.fillStyle=gr;g.fillRect(0,0,64,64);}
+const N=140,P=[],E=[];
+for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),t=i*2.399963;P.push([Math.cos(t)*r,y,Math.sin(t)*r,R(0,6.28)])}
+for(let i=0;i<N;i++){const d=P.map((q,j)=>[(q[0]-P[i][0])**2+(q[1]-P[i][1])**2+(q[2]-P[i][2])**2,j]).sort((a,b)=>a[0]-b[0]);
+  for(let k=1;k<=3;k++) if(d[k][1]>i||k==1) E.push([i,d[k][1]]);}
+function size(){W=sky.width=innerWidth*D;H=sky.height=innerHeight*D}
+function frame(){
+  f++;sx.clearRect(0,0,W,H);
+  const cx=W/2,cy=H*.42,rg=Math.max(W,H)*.48,ay=f*.0016,ax=.34;
+  const ca=Math.cos(ay),sa=Math.sin(ay),cb=Math.cos(ax),sb=Math.sin(ax),Q=[];
+  for(const p of P){const x=p[0]*ca+p[2]*sa,z0=-p[0]*sa+p[2]*ca,y=p[1]*cb-z0*sb,z=p[1]*sb+z0*cb,s=1/(1.9-z*.9);
+    Q.push([cx+x*rg*s,cy+y*rg*s,z,s]);}
+  sx.lineWidth=.8*D;
+  for(const e of E){const a=Q[e[0]],b=Q[e[1]],al=(.5+.5*(a[2]+b[2])/2);
+    sx.strokeStyle=`rgba(60,140,255,${.05+al*al*.34})`;sx.beginPath();sx.moveTo(a[0],a[1]);sx.lineTo(b[0],b[1]);sx.stroke();}
+  sx.globalCompositeOperation='lighter';
+  for(let i=0;i<N;i++){const q=Q[i],al=.5+.5*q[2],tw=.6+.4*Math.sin(f*.04+P[i][3]),s=(6+16*al)*q[3]*D*1.4;
+    sx.globalAlpha=(.12+al*.8)*tw;sx.drawImage(spr,q[0]-s/2,q[1]-s/2,s,s);}
+  sx.globalAlpha=1;sx.globalCompositeOperation='source-over';
+  requestAnimationFrame(frame);
+}
+addEventListener('resize',size);size();frame();
+})();
+</script>
+</body>
+</html>
